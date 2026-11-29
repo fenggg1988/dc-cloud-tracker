@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 08:11 UTC",
+  "updated_at": "2026-11-29 08:23 UTC",
   "count": 120,
   "items": [
     {
@@ -28,16 +28,6 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NeDFjeHVVVVZWWXBVRWpac3dpakRwOTYxNS1mX1Z3aGU2YVNVRXJNajhOUHR6ZEhiSEMwVmsyU2tFMXd6TFZiUWxmakV1dm1lYUNqdUV5VWJoR0JSRnNwX2U1Vmt4WWtPeGx2VUI5NmE2UQ?oc=5",
       "published": "2026-11-28",
       "ts": "2026-11-28T22:30:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
-      "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey",
-      "source": "TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
-      "published": "2026-11-28",
-      "ts": "2026-11-28T20:13:37+00:00",
       "queries": [
         "AI data center bond issuance"
       ]
@@ -121,6 +111,16 @@
       "ts": "2026-11-28T02:32:47+00:00",
       "queries": [
         "data center construction gigawatt"
+      ]
+    },
+    {
+      "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey",
+      "source": "TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
+      "published": "2026-11-27",
+      "ts": "2026-11-27T20:06:14+00:00",
+      "queries": [
+        "AI data center bond issuance"
       ]
     },
     {
@@ -224,6 +224,16 @@
       ]
     },
     {
+      "title": "Iran Reportedly Identifies Google, Amazon, Microsoft, Nvidia, IBM, Oracle And Palantir Offices In Middle East As Potential Targets - Stocktwits",
+      "source": "Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYUg5dThxdzlKWU80M3FpNHVGb0Zxc19JenZfZTBrTjliMWxsLXAwM04zeTVnWnFRNWJiU1M1WUltbmI2Q050a1VISXg5cDdDSC15VTRyTjc0NVIwUnZKOWNCUG9JSFdYemlITW1saEp0N0thamtSTVBwUXJmWll1VE5uTlB1LUphZi1CaEdRRDlHMUJrQWVKXzNKWXdqME5ZSmNSTEZoX2l0cUJ4RkJXUVhFdzMwWkJES25LalJIS2lLY3E3Y3c4eFZvY1hrcDlreVMxQ1AwdkZlUm5Xd1B1TDNicHJVM2Zybnp4b0FPd2dza3RSRUNaNHRqM3VyNDlIOHR5VmdhTWk1eF8wV3VBYU1FbDJFbFJ3?oc=5",
+      "published": "2026-11-26",
+      "ts": "2026-11-26T15:01:58+00:00",
+      "queries": [
+        "GPU purchase Microsoft Amazon Meta Google Oracle"
+      ]
+    },
+    {
       "title": "New U.S. Chip Rule Is Now Hitting AI Data-Center Loans, Not Just Nvidia Chips - 24/7 Wall St.",
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHprZ2lJdlNKYV84Q3QwSzFNVEhkclh3M2FGT3drektXUWpVZ2J0TmttOUMzMDhJa3JiZjZ3QjlaOFA5YnFmQVA1SFVnbmt2NnhlU241X25pTnpDdlF6eFEtcDhpY1ZDSUlFSlM1TW1YOEkzTXI3X2VGeXV5VVlRUnMtdUEyUTh6TWp4Q0VWWUg0dnBJYVVUbFJIYThwZjFWVGU3NnQ2TzFhUjNjRDFLRUN2U0xWdmlpYzFV?oc=5",
@@ -294,6 +304,26 @@
       ]
     },
     {
+      "title": "Oracle, CoreWeave and other tech stocks bounce back after selloff - MarketWatch",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTFkNFMtbmN2M3hMamNGeTh6S3FONEUxUTVDRDBnX1R0VTVGdGV2QXJrcXpfZGM5ejBNUnZ0VDJIcEdKNzU4S3NaeUU3R2ZsMElENWhmb1pVS0hqLUdNeUZlUl8zeGg5dDdUNFdfbU5RUDZaVThxbThTdlJlaHNrTHdLQjhhNmQwekEwVklHS2Z1VnlKZlh1ckhfTXEtUndxcVZwQTlreEF1TGVybzAtMEhaeHgyblI3bFEw?oc=5",
+      "published": "2026-11-25",
+      "ts": "2026-11-25T22:16:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
+      "title": "AI Debt Insurance Costs Hit Records as Oracle, CoreWeave Default Fears Mount - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBZ3pFSlB4UjFqU3RQMWtMY29NdzUtSnNqRjlSY3lsVFR4Y1BMQXROeGdiaUwtOFdDYnBIQll6dnhYU3IwVFZJcXNJU0luOGtPeWRCZVB5ckI3TmQ1ZFJRbXRJd3B0bG92NWRrd25HLTNrUUtVMEE?oc=5",
+      "published": "2026-11-25",
+      "ts": "2026-11-25T21:55:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
       "title": "JPMorgan sees $450 billion in AI bond sales for 2027 before growth slows - Startup Fortune",
       "source": "Startup Fortune",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRF9VT2pKUG5zaTZuS3BaX2JmakxvS3Nuck1sX2lfWnI5dTJQYzROaW5VMHczU1lVNmVDaUVVYmtjZTRmOF90VWthNmtHeUNJWWZPODBGaVBYd1RJV005TDBmZ3lzaENfX0h4STJ6b2FKNFhpeXhhM2o4aUlIQlpsa3EyR3ZvNEFYZG9MU1JUUHNrbHBaQS1aWHR4SjM4YW5r?oc=5",
@@ -334,6 +364,16 @@
       ]
     },
     {
+      "title": "Oracle Shares Plunge 8% as CDS Hits Record 356bp, AI Debt Fears Spread - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JTHVXc3dPVXJJdWVwUFhJZE4tSmNWVTNKclBqMjdWUXZ1TFQtS2FOZEpXbDdWNXBuY205SWVIc0xyVGtobElKMlRRMUpHc0VWSE9iZl9yeUlSOV8wN2h4LUNTN08wZnAwajNFdjlaai03RTM5bFE?oc=5",
+      "published": "2026-11-25",
+      "ts": "2026-11-25T16:35:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
       "title": "Billions in Data Center Deals Grind to Halt After AI Chip Curbs - Yahoo Finance",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzBLOEdxVEtoZ2Z4Q0I3ZXBNTXZDV2FwckpNNjJIaVVqZWlBM25XUVdabFlsNWVYZ0hUY2pwU1AyY0dHZUwyZ0JGTGo4clRnMDl5a0tweEFtdzJNWWNCRlZZWXU3bmtXMEZvNDZEMEhSNUI0ei1mNThRaXlkVmpMUnJZSjZsLV9qOVZVbDFHeG82dXJyblBjdi1MbWk?oc=5",
@@ -341,6 +381,16 @@
       "ts": "2026-11-25T16:01:00+00:00",
       "queries": [
         "data center financing billion"
+      ]
+    },
+    {
+      "title": "Why are AI stocks falling? Investors fear the debt behind the data-center boom - Nacionale",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWlMUVBGLVVnMFpaZ1lWbURwUVNDWG1aTDJiN0FpZ05nOHRTOUV3aExrOVVtSVBEbU00ZUgyUWJTeWUxaHMxUVdITGpibmNhSGwxakhqZVR0SHgwUmo4Z0EzRUZ2T0ZsZlZwYkl4bFRFYUw2WEs4cVZuQzhoelc1SFNFb25uWnBSRU1mUHdGYUFuanptVnd1OWFEZ2RJc0FxNjFSUU1HMy1rMVlUdUZONHhDOFJPQQ?oc=5",
+      "published": "2026-11-25",
+      "ts": "2026-11-25T15:43:28+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
       ]
     },
     {
@@ -354,6 +404,16 @@
       ]
     },
     {
+      "title": "Credit Markets Start Questioning The AI Borrowing Boom - Finimize",
+      "source": "Finimize",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY1BLbks0OGhFM01kOXhlVGFfWDBCRTZ2WFB2TGRUc2NMMW1scl85VENCNXFJM2lnbVVMa2tocWZRdHVMYWNWZG1CdVBtdzhuZHhOa0c1Vmg3WmNPQ2kxYURQa3dzNGp1WFBkR2xFeklrWW44cjFadlVsV001ZWRXN1pRQV9oWWhFcHZj?oc=5",
+      "published": "2026-11-25",
+      "ts": "2026-11-25T12:40:28+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
       "title": "Anoris Capital's Maggie Wang: The Risk in AI Infrastructure Isn't Demand—It's a Timing Mismatch - BigGo Finance",
       "source": "BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ldWtlV05qRlZmZi11bmFqM1ZVT3huVXFodGJvcEN1NW1PZnp2TldPWTFyOFVWaXdxNzhDXzZMVml2NVRxT2NIenRCRVNCQjBTRmVGTWZkTGc0aGM?oc=5",
@@ -361,6 +421,16 @@
       "ts": "2026-11-25T11:08:00+00:00",
       "queries": [
         "AI data center bond issuance"
+      ]
+    },
+    {
+      "title": "IREN Sinks 15%, CoreWeave Tumbles 14% as Neocloud Stocks Backtrack Monday's Rally; Nebius Drops 13% - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORHNNbEZWYWl4U1Z3YnlJeDFXQS0zc04wY1JoU2RFalFLbEJibVZMUTV1RXY1a1lCZHd1ZENvMU5RRXNaNVRtN0dvMEtXVS1OWktIYXVFLV9BN2tWcDlMTk1hRmI5amx4RGFJcC1kR19LeEJTVkNtVWU4ZjhTRF9XUDBHQ3VrRnlXUkZLQXJVMzQ3T1lzczZHWXBZOHVySzZpZjVXdnVnZHYybkNmejN1cTZYNDQxOGtiNkJDTnFGLUpIdGphbXJmeW1BMXVoTUh3Q1Ew?oc=5",
+      "published": "2026-11-24",
+      "ts": "2026-11-24T17:02:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
       ]
     },
     {
@@ -464,6 +534,16 @@
       ]
     },
     {
+      "title": "CoreWeave Just Dropped 25% in a Month. Will CRWV Stock Hit $40 or $50 First? - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV0J0am9yMVd3dTdnblVMdHcxbFRTcGd2SHNIQUs5bi1BcFdmRS1RRHZ1UXBIa3NHb05ZS0xLdEVaVGVEdmxINHR3UVlsWktXZDNIQ2lrLTlxV09ucW1KLTl4UHRQc2dqTG5CUHBqVzJHY0RfalNQSGs4UGZXUWdnUUk1OHdmM09tQlhieU45S05CMS1rR2t3TGVtTmNsbUVPSnRNQTNHN0VUelF3dWF1WXd1N2RZZw?oc=5",
+      "published": "2026-11-19",
+      "ts": "2026-11-19T08:00:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
       "title": "Hyperscale Data Revenue Rises 84% as AI Buildout Faces Funding Gap - Securities.io",
       "source": "Securities.io",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTVENnQ4d3kxZVlzX1BmQTMxSmRESkwxOVBwVXpUZ3NWdVI1MDFwQm1UVGlOMUVVU19aa0NWSGl0SFRaSGpaU3MzUVVsRS1GZDZLaThUeTExQkoyUV9PN2RCY2hfaWkyVDlXamM0QlN5QVpGUVRDTlBXMHVadGlzNWNLWkxYNGdwajQ2UENPaEFmdTVVeTlF?oc=5",
@@ -481,6 +561,16 @@
       "ts": "2026-11-18T16:30:46+00:00",
       "queries": [
         "AI infrastructure funding gap"
+      ]
+    },
+    {
+      "title": "AI Giants Cross Borders to Issue Debt, Reshaping Swiss Franc Bond Market as Single-Deal Sizes Surge Tenfold, Raising Crowding-Out Concerns - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YOXZ1d2g2XzlyVGcwTVViVVU2SG5lT2JzeGQ2bkRONHRmWGpxbkFTcVVGY0lnM2h1d05wTnpBOTF2YUVxN2kwQnZSUkw0YTFJMDI1NUdzUlp5V0l4U0dTQ3d3WFhCVHY4VS1Va1E1T2ZvOWtBN3c?oc=5",
+      "published": "2026-11-18",
+      "ts": "2026-11-18T08:00:00+00:00",
+      "queries": [
+        "AI data center bond issuance"
       ]
     },
     {
@@ -534,9 +624,9 @@
       ]
     },
     {
-      "title": "Fed Financial Stability Report: AI Data Center Debt Hits 31% of Investment-Grade Issuance - Tech Times",
-      "source": "Tech Times",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaDR1YkV0QU1vdHc2S3FpZzNjaHpkUkNBeDVoeno1eEZTY3hCcEhhUjVPbkRaLXRHSWdMWnRGUU81RHcwdlBncmNvRmpQWFVTaFhKSVBkRG94eHRQM1VFMDlVQXp5SGhZNmpnTXQ0LVlCQVR2dU4xbEpBTXdoaE1JOHdFQlJ1NHZTUG8tZTZxTXRNNXNkMDc4VENodERJRXNoZVE4YzBnMnl1NUlBRHNCNG1lWlNCSW1RY2ZpZk1CckFuSS1HUk5Qb0RCYnJNdUZwWUt5RzVB?oc=5",
+      "title": "Pimco says AI bond spreads may tighten as data centre boom slows - Yahoo Finance Singapore",
+      "source": "Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcnFMelBTYkZWczg5azRYUTAxLV9QWE1wMlJrcjh1M2dJM09KUjA0eG55OEc3WDllRV9wRDVZakllVllVRmRMQzRfWmZ0MDlpTGdqOGVJR3lkU2oxT3dTT3ZEbHhDVnFxU0hfRXJ0STYxSzhMSmpJcWZGV0RBdi1nbw?oc=5",
       "published": "2026-11-16",
       "ts": "2026-11-16T08:00:00+00:00",
       "queries": [
@@ -544,9 +634,9 @@
       ]
     },
     {
-      "title": "Pimco says AI bond spreads may tighten as data centre boom slows - Yahoo Finance Singapore",
-      "source": "Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcnFMelBTYkZWczg5azRYUTAxLV9QWE1wMlJrcjh1M2dJM09KUjA0eG55OEc3WDllRV9wRDVZakllVllVRmRMQzRfWmZ0MDlpTGdqOGVJR3lkU2oxT3dTT3ZEbHhDVnFxU0hfRXJ0STYxSzhMSmpJcWZGV0RBdi1nbw?oc=5",
+      "title": "Fed Financial Stability Report: AI Data Center Debt Hits 31% of Investment-Grade Issuance - Tech Times",
+      "source": "Tech Times",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaDR1YkV0QU1vdHc2S3FpZzNjaHpkUkNBeDVoeno1eEZTY3hCcEhhUjVPbkRaLXRHSWdMWnRGUU81RHcwdlBncmNvRmpQWFVTaFhKSVBkRG94eHRQM1VFMDlVQXp5SGhZNmpnTXQ0LVlCQVR2dU4xbEpBTXdoaE1JOHdFQlJ1NHZTUG8tZTZxTXRNNXNkMDc4VENodERJRXNoZVE4YzBnMnl1NUlBRHNCNG1lWlNCSW1RY2ZpZk1CckFuSS1HUk5Qb0RCYnJNdUZwWUt5RzVB?oc=5",
       "published": "2026-11-16",
       "ts": "2026-11-16T08:00:00+00:00",
       "queries": [
@@ -714,6 +804,16 @@
       ]
     },
     {
+      "title": "CoreWeave Surges 16% as Beat-and-Raise Quarter Eases Financing Fears; Nebius Gains 13%, Oracle Advances 5% - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTXAyeXhMaEhfZEpGZGVKV2h1N2hEbFRKSUxmeHdEMkRKN2hMUllaN2xVclB1QW15bUhrbWZiT2FYM1lwbkNvVGhoSGpaT3lhQ0FlWUdxVzkxdWFhUzBIam9KS0V4aVY4NTdzNkg0bldQdm5XSVdLaTBjYTRKMWY2WGhSbXVVOHNXVWhtRjVLWXR2amxDZW1NTnFBMXc5Z0Jpd0VGa0YxNVZmSC00a3pSenhKOU1LTVo2eHJwMWJrY0hYbl8tOXY4R2tSLWJzdlEtbHU1Y1c2a3NCdw?oc=5",
+      "published": "2026-11-11",
+      "ts": "2026-11-11T08:00:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
       "title": "AI debt faces pressure as Democrats prepare to take over Congress - Reuters",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalJvYkZzQXhzZ2pHSFo5c2Jfb0VfZVpNNXpHZEE5dkxUM0lUYmdEeG1rbUNzV1JWbzNwMnBwSGNTeHZjS3p4TEVzTDBVSnNQbG5oUG1GTW82VVBsaXA4dTFHVnVkZUpJVFprQVhXbG9kZjUzTUgwaDFhMTYwYlBfTVJJakc2Q0h5eWc4Z1FEOTM1Y1lmUW56Qzd5SkY2cXhtZlFNb1NQVXpBOVJkc2JqTTduQ2dfQQ?oc=5",
@@ -774,16 +874,6 @@
       ]
     },
     {
-      "title": "Banks, investors grow wary of AI debt, spooked by market selloff - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUktuREpUZjNlTWxZaER3aXVBUlJvazI5Q2d6STdNekNFVjk0UDYydFNlYS1zQzBlOFdzdk9waFZOeFBvLUhKUG5YOURmWE1xTkFvcFhqTmdTa3dvZ2NFTW12VW15XzA0MW9LWmlDb3BCTGc3ZllkWS1FMU9lbS1JbllDV0FhVGs3elh3azhtYWx0WkVpYnk2eDVSU1NtU2hZQXc4UUJJdkdELXNuVW1mZWJDLWFtZw?oc=5",
-      "published": "2026-11-09",
-      "ts": "2026-11-09T08:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
       "title": "AI Developers Face 2027 Rate Shock After $1 Trillion Debt Binge - Bloomberg.com",
       "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFhlUF9VQ1lUclVQSENzZmtEa1l4dGVwZDNZTWZTT1czYTAxSHVyYld2NjB6QWExS1o3U2xWdzhnNXJCVURraUEtcHE5eVJyY01WOG9KNWMzVjRSNnlfX3g4VU44LVpFN2VZemViWVNSOE9ldzlveEwxTldIRTA4T0lhVnUyc05GWXFlaEl4NGtNSG1jOHRvbmRjYWFDdEdVX1VGVG9WTTlKTnBDNXlFWU9TSQ?oc=5",
@@ -814,16 +904,6 @@
       ]
     },
     {
-      "title": "Alphabet Weighs First Local-Currency Bonds in Hong Kong, Singapore Worth approximately $3.0 Billion to Fund AI Investment - BigGo Finance",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qUWRxZ3dPS1RPRmdDY1ROWERBSGdGbUd0ZDNjNzJlUGJkOFdsR0pmWDYtT1VLLUlmbFVKNmxOUGVwaWVzQklSbWk4RUFBZ0czQm1KaTB6bHgxaXhYc3o0cUZ0RWgtVGtkQWhZZmJZZGM1M3d4VlE?oc=5",
-      "published": "2026-11-09",
-      "ts": "2026-11-09T08:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
       "title": "ING looking to offload US$ 500 million in data center debt - W.Media",
       "source": "W.Media",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jUk1oTThnVEZjNjZlVlNVdF9WTlMxWXNUdW45c1hYS1NrWGs2bzA2ZWRSYTNmakJhM1FvN2NvbUt3bkpjV0ZyWUVwUVJHX0s5T29Tdlkza1ZuVGpVcWFJTy1CVUwzTXhkalMzZk5MRmkwN0VJd1VyMXJ5a29pVFU?oc=5",
@@ -831,6 +911,16 @@
       "ts": "2026-11-09T08:00:00+00:00",
       "queries": [
         "data center financing billion"
+      ]
+    },
+    {
+      "title": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest - The Motley Fool",
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
+      "published": "2026-11-09",
+      "ts": "2026-11-09T08:00:00+00:00",
+      "queries": [
+        "GPU purchase Microsoft Amazon Meta Google Oracle"
       ]
     },
     {
@@ -890,7 +980,8 @@
       "published": "2026-11-06",
       "ts": "2026-11-06T08:00:00+00:00",
       "queries": [
-        "data center financing billion"
+        "data center financing billion",
+        "Oracle CoreWeave data center debt"
       ]
     },
     {
@@ -904,6 +995,16 @@
       ]
     },
     {
+      "title": "AI Debt Crisis Spreads: CoreWeave Bonds Plunge, Credit Alarms Sound for SpaceX and Oracle - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zOHR1VUNqN1FrOU5hel9xR0tkTkNTRFNzMDdTa3ZjZjVlOEZQSnloWWRaUUhrVU9tRG5TTUViSm5SOEVRNXJGY0VoS1c1UjlwcUNvY3BLTzlVUkN1c0VrTWFjSzZuX2cyUWc1Zk1LVkxrOV9IRnc?oc=5",
+      "published": "2026-11-06",
+      "ts": "2026-11-06T08:00:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
       "title": "Polar lands €75M facility, crossing €1B raised for European AI data centres - Dealroom",
       "source": "Dealroom",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0JleU1NZFNQa0RqU3pUTmtGMGx4UjQtcG96UGRIWXhxRjdIT3M5RUV2a1lLSjAxVHlMcWFVNEh3ZzlDaXJvbTRrNk01eVJNclZnaF9MaDNKLUtHcFpHZHdZYlppR29NcnQ4Y2RTT3huVG82aXB0a3J6dHc0aldvTjhMUXVTZU5tZzE1a210azNJMGVmcnlJRUsxRGdNVld5czdJTlNOWkxWUQ?oc=5",
@@ -914,9 +1015,9 @@
       ]
     },
     {
-      "title": "A tiny Ohio town just found a way to make data centers pay - Vox",
-      "source": "Vox",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGs3YmNGdll2elRrM2laZzFneVBKa21pMlBuajYtTmpPTzhvZ1UyV0E1WkFyT1QzQWRYR1FORE9iQ0h2LXhEQUlLTUZqSmhZaU9nNW5KVl9peC1zdzVMdmdkWi1faEx3MnJhRnpXekMwZDA0aEtuQ0lsNGZSY3haVjlHQjFsS1p0NXVXLWlINWhsZw?oc=5",
+      "title": "ING Lists $500 Million Data Center Loan Portfolio for Auction, Signaling Retreat from AI Infrastructure Financing - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpMUt6Rmp3SFFiZ21TbU93Z0NfR2tfNEFYVXprSXlGMmZQSzlzZ3h1d0dPN3BiZGhKZ0JhNy1CUjBCNEM4ZDVYWWE2eTRtT09Gb3ltczd0QmtFblJ1Sm0yQlR5dEYzSHdtT1FyZ3Z5aThzWm15UkE?oc=5",
       "published": "2026-11-05",
       "ts": "2026-11-05T08:00:00+00:00",
       "queries": [
@@ -924,9 +1025,9 @@
       ]
     },
     {
-      "title": "ING Lists $500 Million Data Center Loan Portfolio for Auction, Signaling Retreat from AI Infrastructure Financing - BigGo Finance",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpMUt6Rmp3SFFiZ21TbU93Z0NfR2tfNEFYVXprSXlGMmZQSzlzZ3h1d0dPN3BiZGhKZ0JhNy1CUjBCNEM4ZDVYWWE2eTRtT09Gb3ltczd0QmtFblJ1Sm0yQlR5dEYzSHdtT1FyZ3Z5aThzWm15UkE?oc=5",
+      "title": "A tiny Ohio town just found a way to make data centers pay - Vox",
+      "source": "Vox",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGs3YmNGdll2elRrM2laZzFneVBKa21pMlBuajYtTmpPTzhvZ1UyV0E1WkFyT1QzQWRYR1FORE9iQ0h2LXhEQUlLTUZqSmhZaU9nNW5KVl9peC1zdzVMdmdkWi1faEx3MnJhRnpXekMwZDA0aEtuQ0lsNGZSY3haVjlHQjFsS1p0NXVXLWlINWhsZw?oc=5",
       "published": "2026-11-05",
       "ts": "2026-11-05T08:00:00+00:00",
       "queries": [
@@ -1085,6 +1186,16 @@
       ]
     },
     {
+      "title": "Oracle Declines 4% as $10 Billion Bond Sale Revives AI Debt Worries; CoreWeave Advances 2%, Microsoft Holds Steady - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNF80VWlicUpTdDRRTkhfREt2R1NUNTdGQTVIdFpBUklHckhEY3BVXzRmb1lDZFQwcno1SkJJbERwYlR6ZnktOHRqaElCMWE4WnNOQmgzODllUW9uc0JBdnE5MGtYLXFlNFdud2wtNEVrN3hwV3dTQ2szMDJIeHUzSWQ0d0pJVGZ0dzUwLWpIWk9oRkJEd1doZUNHdWlzUGw5Q0xBZFI2M2x2blExckc2RGY3TlpXa19Xb2dreTJCVm5fVGZrbUV6c3FUa1NnbjgyWHF6Mzd6YlA5c1h4S2dtSDFKOU1pV0x5?oc=5",
+      "published": "2026-11-02",
+      "ts": "2026-11-02T08:00:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
       "title": "OpenAI’s flagship Stargate mega campus nears the finish line - fDi Intelligence",
       "source": "fDi Intelligence",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDlibWNwY1pYcjBNVGNnWGtXMWcwSjVZcXotandYUEg4LW1ENWp6QmstQzF5SnB5aW1YMk1BTGZocG1JMk0wY2NLZ0tXeFlPbnd4ems2V1F3N01Vd1BLMzVETjFjNXZCYVcxMXlkSTd3cU1kM1hOeFEyRXA1QjFNczB3?oc=5",
@@ -1092,116 +1203,6 @@
       "ts": "2026-11-02T08:00:00+00:00",
       "queries": [
         "Stargate OpenAI data center progress"
-      ]
-    },
-    {
-      "title": "Applied Digital's (NASDAQ: APLD) Interest Bill Surpasses Rent Revenue As 800 MW Financing Gap Rattles AI Infrastructure Sector - Foreign Policy Journal",
-      "source": "Foreign Policy Journal",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNa1NxUkl4ZWl4YXRPYzBGNGtETDFKMm5jWUhpNXdQZVk4QU4wT1R1NkFaT1hjdTZ3S21HVmZlT3ZVeEtNMV94NE9CREJHMERPVkJaRGhhbTNmRTFHSGd6YldyWXpVdE1LY01MYWdnZWxRNkVpX0Z4TjlheDZ1dm1VWDd6c0hBS19oX1NVSWFsb2VSRFpxaTVZOGtVZUFfQ0dVZzJ0cGZaMjVKWUNuU0NNQkhSSUsycHR6VHl4ZThDLXhQOWFOUGFydVIyZy10b3VNTU5JZzVyT0JEaDVZV1RwYVhhT3Z2ZVNxVFF4eDFwZkEySUx3QzJsOTcxTC1WT1Z0?oc=5",
-      "published": "2026-11-02",
-      "ts": "2026-11-02T08:00:00+00:00",
-      "queries": [
-        "AI infrastructure funding gap"
-      ]
-    },
-    {
-      "title": "Wall Street Is Starting to Call the Shots in America’s AI Build-Out - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzd0UTk0VHlJYlZiaUJvMEppbkx0dVVTMHowLVJUODlYZzFBZUdGMG1DVWxZbkRWckxnVURTa2FRMzg5VGRJc1JNeExKR0M5dHdRbHdHVTh1dmJDenQ3X3ItR21ua3ZoLWdsc280Q1ItaTJZQ1ViRTQxRlBCR1MtMDdkVnppaGVZcXhOakZOZDhRdllRbHBVdElDMjZTbGVZdkFfS29zS2xaZw?oc=5",
-      "published": "2026-10-30",
-      "ts": "2026-10-30T07:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
-      "title": "Who Will Pay the $2.6 Trillion AI Infrastructure Bill? - Boston Consulting Group",
-      "source": "Boston Consulting Group",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaUWhMRXRQQlNleE51dy1lNkY4ekRqRFN6ZG94NDE5MXFXMGF1NjF3ckNpZE15UnhMNGpsVFNPTnktT2hYN0xGRTVGWi1qYXJscXYwa3BTUDlldjh2MFNzbVJTcUEtRHozdHlNQ2tIUk1hb1NRaWNR?oc=5",
-      "published": "2026-10-29",
-      "ts": "2026-10-29T07:00:00+00:00",
-      "queries": [
-        "hyperscaler capex data center"
-      ]
-    },
-    {
-      "title": "Market Intelligence Exclusive research: Who pays for the data center buildout? - Bond Buyer",
-      "source": "Bond Buyer",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlhLQk9DdnlidlBXeDQyQzhxaTNGMlJmTUx5eXJBTllLSkFreExFcE5FRWRBMVdrX1dsMUN6dnY2bDlQUFhsaHhZRVpYX1luMTNybzVnMzFxbXg1VWs5OHVjMmd1aGJPbHpZeTRwOWJ1cVY2MlhIaVFCazNVWWNpMy01TDgtME82UGN6eWpMMGZmNUY4?oc=5",
-      "published": "2026-10-29",
-      "ts": "2026-10-29T07:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
-      "title": "Aon CEO warns AI data center insurance risks could threaten financing - CNBC",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPekFhZE9lQ0p5SUFMS3dMN3VhREszZndabm1fRW91TW1OYmFLa1RFVnBsbXI4LUQ1VWJkYl9iVjV6dDRETUJhSzdIcDlabXktRGFJM2VrQmtCbF9IWFhDZk15NkhoUXA0T2NFb2lYX3F5Z0dkSFJOZmd6bHRfMWpYTNIBhgFBVV95cUxNM3AwVEtCaEJ3dXdiTHEzZ0hVUzNfelBlb2ViMWwwckhQNm9jTUpEZC13bDhYb2F2YXVtQ2hoeGxFNzJIRjR6eGFnd3JTY3VwUWlRU0FWeTNnMGNWM0tRcjF3cHdTTHkyd0w5b3ZBWF8wVzIwZi1rYm1rV05Qb2ZsZmVNN29aQQ?oc=5",
-      "published": "2026-10-29",
-      "ts": "2026-10-29T07:00:00+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
-      "title": "HSBC Seeks to Hedge Data Center Debt With Credit Risk Insurance - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFFVa1k4M0piYVUxbnl0RERBMS1XR0NKZ1JpX1NFV3R3em4zNGVGem1xZVV1ZTB3YWR6UkRnYTFqWDZKT1hjTk1VY3RxcHlsaTBjaDRaT2xBQVpjVHpzS0pNY1U2amdZSFB1VDhWdG96YWwxejNxZ1BZUjBxeE5BOUNsUzdEN21qalpmYzBYT1RvODljR0tXd2F6cTRIQWdjZmhQT3FtbmhSUnp3UFRkQUVmNDM?oc=5",
-      "published": "2026-10-29",
-      "ts": "2026-10-29T07:00:00+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
-      "title": "The 50-Gigawatt Test: SemiAnalysis Sees a Historic Data Center Surge in 2027 - Data Center Frontier",
-      "source": "Data Center Frontier",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdFl1VVFaUXV1QXlWQ0tjREY1T3NLbElDTW13S0N4T0xLMVQyaURUa0pfbzk2SWI5YVV4MnBLWEFpbmMzRE5LNXowYzFpTi1lb0NZQVptbjZ1TllsWTNxdEhXSDZsOUhRMklwTjFYSVl2Q0JSeDl3WDVvR0pIcm55dWh0eXlnLWFIZDB0MHAwU3dsVFZrRVM5WVhtb0lsbkwyTGNkWDZXbWRyNG9jcDg4a2FJeW5xeXhabkFQaGh5ZmwxQVBQOUtJMDZNeEYtWnZGQ2NaeA?oc=5",
-      "published": "2026-10-29",
-      "ts": "2026-10-29T07:00:00+00:00",
-      "queries": [
-        "data center construction gigawatt"
-      ]
-    },
-    {
-      "title": "AI Data Center Debt Yields Hit Double Digits as Buyers Balk - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZUt5STVMelBJQkRBZXJMYzFISWRhbmREWWcxc0NncXlvNVdONERwMFd5MkVldXBYVkJUQWx2Y0dQZ2pyNlRvUXp0MUdHNGtLbHFPaF92MkxzaVhsSzNnV1hhR3VkRk0tYWJQYUF6YnpmNnVWTzZ0N3VUTWdEVHFmUEhrUzI3NXRqaVlNc2N3dG94Zw?oc=5",
-      "published": "2026-10-28",
-      "ts": "2026-10-28T07:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
-      "title": "AI Infrastructure Borrowing Boom Pushes Global Bond Issuance Past $6.6 Trillion; Amazon Jumps to World's Fourth-Largest Borrower - BigGo Finance",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jeG5udDJGUFJDaUx1MHlXcnJEeFVxNEdjTFUzdXJNTXRTaThwd1FUTlZHV2YyRE9UVUpXZFJWSU8wSE0yWHV0UUFjSEtnUVJfQXRYMXItSUtSTlduUGsycFhIaHJiUTZhenN1MzZJUUhibGloSVE?oc=5",
-      "published": "2026-10-28",
-      "ts": "2026-10-28T07:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
-      "title": "Barclays Turns to Insurers to Hedge Billions of Data Center Debt - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVDd5cW9oRGViV1dyRFVyd3NPdVp4RnlKek1CcUZSNTNpQWxaOFlZdWd5dVV2NGd6dkpfYXNfREZLTHJSVnItR1hYX2tWQUx1MjdMbTZUczdvNGZsMlVmS1FYdVRNdXZaanY5VDZBX1diZGVTYVIwX21zbG84ODZnamN3ZmtLN2xUenJ2c0tpcUNBaXYwYTV0d0hLbVdXM0xUeWlocTBFYW5HM2E0RWtmOURZNWtoZw?oc=5",
-      "published": "2026-10-28",
-      "ts": "2026-10-28T07:00:00+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
-      "title": "Banks Shelve Bond Sale for Anthropic-Tied Texas Data Center - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWZ1cFJjWU12d2ZBMU9WVTFvbXFMdXBwaUFMRko0VXBXYkZadEM1dDRsRi04QjR6TjE1NmhpOGY3bDBNdjlrWXUtT29uc2NTNmpVTzE4QnQ0ZkRtNURPOG1OZW5QOGFyMGJ2R196NFhxTThFZGlpSV9PdlVBRFJXdm0wdHRzSnpOTEtPR18ybFpXSGZESWNxeEhEdGotYUJNOHhXYVR3XzlDVlVabjhV?oc=5",
-      "published": "2026-10-28",
-      "ts": "2026-10-28T07:00:00+00:00",
-      "queries": [
-        "data center financing billion"
       ]
     }
   ]
