@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 08:51 UTC",
+  "updated_at": "2026-12-05 09:20 UTC",
   "count": 120,
   "items": [
     {
@@ -88,16 +88,6 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekhQVzdVeGt5NWx2UjdVUlBwZF9GSFMyRXR2Z3pGWE5wdWZPSFBSZTJYbS1YSVBlNzRXcXp6SUk3RG9icUd5R3VuSlY1cGFELWo2SFFVSFpSZ3cyUm9YeU10clJnXzluNmMyMDhzcnZWRXVaNlY0aWpLQldkZ0c5alZ6YnpQa3RqTnlFQUIxZEVlY2FYWjB3WC11OWhnNHNKNndPOVRmektIUFZDdGdYOEtYM1AxWFhESzJsQ3Z4SHNNMnZsRnJmWmt3?oc=5",
       "published": "2026-12-04",
       "ts": "2026-12-04T09:17:02+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
-      "title": "US chip curbs spur closer scrutiny of Asia’s AI data centre financing - Free Malaysia Today",
-      "source": "Free Malaysia Today",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGtEVkZhTFBPb1I1bmJuRXpsNkVtRnlJbFBQNVdsMzItY0tMTUVZZFBFVHk0MFU0T1QwZ3dBNExPTmtTM3BrSVkzYTF3N01HbjVKZ3Q5UVBuY0NwODhHNjcyeS1SWGc3UXlaR1Y4N2Z5ZUVNUVpUVzNmU0QxSldBR3FhQ29NNzAtU2w4NGstaDFQdEJjcVlCSi12YU9meUlMRG1KTnpFZUlmXzlOWjZVMmdMY25JSzRqdjVJSWJiVnBmOFVLN2NpUG1qVTU?oc=5",
-      "published": "2026-12-04",
-      "ts": "2026-12-04T09:09:00+00:00",
       "queries": [
         "data center financing billion"
       ]
@@ -271,8 +261,7 @@
       "published": "2026-12-03",
       "ts": "2026-12-03T01:10:02+00:00",
       "queries": [
-        "AI data center bond issuance",
-        "Microsoft OR Amazon OR Google OR Meta data center capex"
+        "AI data center bond issuance"
       ]
     },
     {
@@ -394,16 +383,6 @@
       "queries": [
         "AI data center bond issuance",
         "Oracle CoreWeave data center debt"
-      ]
-    },
-    {
-      "title": "Analysis:AI debt selloff exposes growing divide in financing its growth - CNA",
-      "source": "CNA",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdk4xbHc4XzlFaU9zX1BRSmZOSFJ2MjN3cW5SZVpMenI2bktQUmd3eDktM0U4LUNtMVktUm5GbWQ0OHdPZG1TQUlucnoxbEtOMExUNEZPczB1N080NVp4NFVxOW5TNUxIQlczdVI3cFdrTWRMQ3B0bmx5QzRQQlNFU29LSG1yTEhCSGlDOHozWnJXa0NzNVRJcU9XQVhydlQ0dkNjUEtkWWZ1WE5wQ2RmYUhHNzhDWFlCQ0dJ?oc=5",
-      "published": "2026-12-02",
-      "ts": "2026-12-02T05:02:57+00:00",
-      "queries": [
-        "AI data center bond issuance"
       ]
     },
     {
@@ -728,6 +707,16 @@
       ]
     },
     {
+      "title": "Meritz Securities: Don't Buy Semiconductor Stocks Just Because They're Cheap — AI Funding Gap Is the Bottleneck - finance.biggo.com",
+      "source": "finance.biggo.com",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwcFdyQ3ptYU1nY2RWeTV4RzR1NXkxUGRxV2VJcTNWbk9WY1h6X2Y5NnlJdFEwcUxmYjhDYzdsMjQ1Skx6aHpRWUlVMU5xZjcyNXFJakNEd3k2ZjNKYkg2c1VvbHNHY2V5YWxUeXNQUldnWVRJOGc?oc=5",
+      "published": "2026-11-23",
+      "ts": "2026-11-23T18:16:00+00:00",
+      "queries": [
+        "AI infrastructure funding gap"
+      ]
+    },
+    {
       "title": "Oracle Rebuts Funding Gap Rumors, Says OpenAI Contract Financing Fully in Place - BigGo Finance",
       "source": "BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYSWVWX2VpaEl4Yzh6MVFaS3g4dF96TzMzZnA5TzhpYnA1RVNxT0VCejZ5NDFid3VVZFl0VFVOanhUemF4cGlFQV84ek8xN3dFZkMzRTZIcjFWaDVmT0NLTGVmQ0tfQVBLcmxObTJodlMtUU5nc2c?oc=5",
@@ -875,6 +864,16 @@
       "ts": "2026-11-18T08:00:00+00:00",
       "queries": [
         "AI data center bond issuance"
+      ]
+    },
+    {
+      "title": "Core Scientific (CORZ) Filed For A $1.3 Billion Texas Data Center - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGRDVHNjZGFOLWh3ak0tSnpaQmhRZmdOaW9EczJySzN3eENpZWFTbTJ3bm5WcWxaeDNPeFhvV0t6T2pVbkpmV0ctTFhaaXQ4NE9sUm1JVHR4QUZfM2NWZzJRVm1vYVNBVWJUeHV5Z1ZKWloxeHA4bUdna0hjTlJBcTBVSmY3b05qS0syR2Zld0VPaFpxWDNz?oc=5",
+      "published": "2026-11-18",
+      "ts": "2026-11-18T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
       ]
     },
     {
