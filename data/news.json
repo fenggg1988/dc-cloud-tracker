@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:12 UTC",
+  "updated_at": "2026-12-09 12:25 UTC",
   "count": 120,
   "items": [
     {
@@ -337,16 +337,6 @@
       ]
     },
     {
-      "title": "Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjkwbDh2TVhkRVBkYXNYRnpfLW5LR0NUVEg0Wnoyb0JMS1BaRVBQNmx2ZS1QLUtzbnU4QVZ2V1dDaTRVQnVTTDROMW11T09GMVJRU213MmRwR1otVnFhVWJiSEpEdnlPZ0VnZ2VYUkRPMHdtb0pMOTRmWTV4Ny1pZV9EaDdvS0RMSVBDRE9JX0x6MTA1ZVJZOVdoaEVxVDJzdWlCXw?oc=5",
-      "published": "2026-12-07",
-      "ts": "2026-12-07T00:00:00+00:00",
-      "queries": [
-        "hyperscaler capex data center"
-      ]
-    },
-    {
       "title": "The Power Companies Wiring the Data Center Boom: $90,000 Across These 3 Utilities Pays More Than $3,000 a Year - 24/7 Wall St.",
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS25TNnZZSW5vZ09WdHZETmtQYW1Nc3ItMklmQXRQUXBXZndNS3diaVhXa3RxVENJTFVNeDZTaHlQS2J2TEUydUtCRkZjQjZ2Q3pEcXdBS2t5b3lHRXU0SXNwRmJvV3dWY1pMT0ZGQWFyY2VreXhqNWtkVG8wUVRQOE9Ic2wtZEppakptWFdUMWhOSWhfWDhXMi1scVh6YkpDV3NOWmpiZUppVTZ4Mmx1MVQ1N2FpTmJROW13MUo0bEk5VVlJV3BJaEcySk9iN3hYNldFa1dENEprYUotYkRaMlA3VQ?oc=5",
@@ -488,8 +478,8 @@
       ]
     },
     {
-      "title": "APAC AI infrastructure investment: Will capital create winners and losers? - Capacity Media",
-      "source": "Capacity Media",
+      "title": "APAC AI infrastructure investment: Will capital create winners and losers? - capacityglobal.com",
+      "source": "capacityglobal.com",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcWVDZmVrQmhxbGxrYnZNTXFMcm5GQ1RKT1U1aHFibzl5MTZKRkpYR0lUeVlQRjVsa29QTE12Y00zUUtqMDVVckpKZG5QeFlaV3FKbUo1RXBzVzYwck84OUlZaGJXUFNZSk5sc2ZKcVhBOEVhSWt3UkZoX25VWnYxSzNfcEZ6bnM3bGJ5MllpazF2Vl9NbWc2QVRUY1NhTE1kRFhBVy1KaWc?oc=5",
       "published": "2026-12-01",
       "ts": "2026-12-01T18:46:49+00:00",
@@ -698,6 +688,16 @@
       ]
     },
     {
+      "title": "Data centre financing: Will the growth continue? - LSEG",
+      "source": "LSEG",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUy1zREUxWnRWVjFkQkZGRUJVSWdQdjFubU5fSUFGWjRZdEFXRDZlRV9PMDZtajE3TFVvN0JzYkl2SkFvTUszdGR2NWhrNDYwa2JTdjMxWExOaW5QQ0hockkzSDRKUVZacWw3VlBqcVpyeWJXRGtjZnB0aVBXNXlwSWYyNS16QWxQS2pfZHRfenNTQ3AzLVhIU09n?oc=5",
+      "published": "2026-11-24",
+      "ts": "2026-11-24T08:00:00+00:00",
+      "queries": [
+        "hyperscaler capex data center"
+      ]
+    },
+    {
       "title": "The Data Center Financing Gap: 5-Year Servers, 30-Year Buildings - Forbes",
       "source": "Forbes",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXJLWnFDNFFnVnpsV1Z1SE1Wci1VdWJKMkJTOWRtbHBHQUFTWG1vSjIxRUhtUlZ4SEpnOGZ1ODJIV2lqRF81RVZUdDhzQ1BlNFZtZ29tRXRFM0tIaHJueVFMSThScTRDWnNVc1FHRndKSWVxOEY0NnVpczhPY08wZk9xTl9oY0dpb0xXdG02UXRlZ2tWU1B3WTB2dVFUaGlwNXZRZFB3Q3o3bXJrY0U3WUhpMjZDSW1xc3BSZWgyVlM4OEpT?oc=5",
@@ -776,16 +776,6 @@
       "ts": "2026-11-20T09:11:46+00:00",
       "queries": [
         "data center financing billion"
-      ]
-    },
-    {
-      "title": "AI Infrastructure Boom Pushes European Bond Issuance Past €2 Trillion for First Time, Setting Record - BigGo Finance",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05THUzWVY5YlV3TFN0MmRrOWNCTThYV1BoUWdHMjRCeXIyNGszRWdDTmhETzVUS09uY1o3Z3FlQzJoMFZFTFA3YWlGdl9ZLVQ4eU9hUFoxRGFyVFpBeklHbmlndnZodW1uVy14MmJQZXc0cms1b2c?oc=5",
-      "published": "2026-11-20",
-      "ts": "2026-11-20T08:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
       ]
     },
     {
@@ -1009,8 +999,8 @@
       ]
     },
     {
-      "title": "HSBC Sold $300 Million Troubled Data Center Loan at Discount - Bloomberg",
-      "source": "Bloomberg",
+      "title": "HSBC Sold $300 Million Troubled Data Center Loan at Discount - Bloomberg.com",
+      "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUdDXzVqbUpCb3VibUI5M1JDbWEwcnZFVUdQT05zQWxfNHRIQVkzTUZ4YVhfS2hKSzdkRm1yRzkxaHRkZGxpem1COVNEQk80VFhhSmFqTnNzc2owM0NlUTc1dXoxRE9mNmI1alZUSWh6ZWhFRjVCV0tYSkF0bnBqVUJhY0UxZE9qbjhubXFJMS1wc1g1VWdqZWhkaHQ2UkpkVGZIOGlYeExRbzV1cHNR?oc=5",
       "published": "2026-11-16",
       "ts": "2026-11-16T08:00:00+00:00",
@@ -1203,6 +1193,16 @@
       "title": "Hyperscalers Are Projected to Spend $1.3 Trillion on Capex in 2027. Here's the 1 Industrial Stock That Gets Paid Before a Single AI Token Is Sold. - Yahoo Finance",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM3JJamR4VFQ3bnJVa0YybDcxbEJ3M2E4VmRJWmxScjVTdkR2UGI0czd2RDlQRGtDOWZ4TmRuczYxSF84cWhOQVp5bDVJc21rTFBFbTE2ZDNUVEJ2UndjRm94SksyU1BiU1JpRVpBcDBUdXE0a2Z6SEhialFIMGNHTmxqN0sybFlOYXZhYngxQkJkTTR5MElGYkExWUw?oc=5",
+      "published": "2026-11-10",
+      "ts": "2026-11-10T08:00:00+00:00",
+      "queries": [
+        "hyperscaler capex data center"
+      ]
+    },
+    {
+      "title": "Hyperscalers Are Projected to Spend $1.3 Trillion on Capex in 2027. Here's the 1 Industrial Stock That Gets Paid Before a Single AI Token Is Sold. - The Motley Fool",
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOTZDTm1PUmNWY1d5TUJHWV9RQ2lQcUp0bTc0R2pUWWNyMnlpZUZVRTFURzAxaXUtMm1NVU9FbXdjTHNRbnFvUEZxXzZWeDd1OThQd2ZxSFlMeC02VmNGSEowVUpnRllnX09uRUN3ZXg4NmVmVXRPQkdhZkJnb1dDb0kxbFE0YVltalFKWThEUjRtV0hTWGtvMw?oc=5",
       "published": "2026-11-10",
       "ts": "2026-11-10T08:00:00+00:00",
       "queries": [
