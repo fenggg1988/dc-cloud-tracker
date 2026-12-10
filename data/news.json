@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10 14:57 UTC",
+  "updated_at": "2026-12-10 15:00 UTC",
   "count": 120,
   "items": [
     {
       "title": "IREN stock at risk as Nscale's troubles expose the neocloud problem - Invezz",
       "source": "Invezz",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjhZNzJzRkxWVnhRN3hfR280T0dVQW9jdjE0dmZMZGZvNGh5TFdnS2VEdzljajgzdHBMeE1ONEVmWVhmTHlsQUs3ajZlSU5MMmVyME9HV0ZzMXRIbDVvYmpNMUYyU0dnS3RNU3Rwa0FiaVlpRkp2WENyOGw3RUFZTTg0ZDNUSU5lNkdmS0V4b2RGRV9NNzlqVkhsTmJuaUlzU29fWGRtdHQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ2VETkgyOVRNWXhQa2gwSVdEejltUEVlcGk0N3pFSmZMWXhESUNZeThuS2xGU2wzekowUGNCT1VWNXZOMmYtMW5lSjZkbEhGVzJaMTVkY0RrZlo2QzlIOEp4MmlrSlRtUXpYUlRJUlNkODFOU0RfOS0yNXktOU5xWV9ad0tNbHRJZ0ZHS2N6R3lfWXppM1Y3dnJoMG8yb2J1WS1MYXFGemI?oc=5",
       "published": "2026-12-10",
-      "ts": "2026-12-10T14:07:34+00:00",
+      "ts": "2026-12-10T13:49:31+00:00",
       "queries": [
         "data center financing billion"
       ]
@@ -393,16 +393,6 @@
       "ts": "2026-12-08T20:07:46+00:00",
       "queries": [
         "AI data center bond issuance"
-      ]
-    },
-    {
-      "title": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans - TIKR.com",
-      "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcDdCbzVQNmY2VFJneVpCcEo1M1BmTnJEeE9TSUVGVVpDS2xaV0xONlVmN3h4WnNjZWJWWVVyLUt1UDVCN0NwY0VBNlNHN2M5bXY5b3VqZm83b2RmZ0NFOTdJRVU4VGZTR25jRDVKcGltSGtfd2cwNWpnbXNkM0lEeTVNLUI5STRCdG1vTFU5WkhsS3BoUFNzalQ4QTJLS3Y5TFpoTkdFdHV4QU0xVTVWMlI4WEhVUzNka0tGdkRn?oc=5",
-      "published": "2026-12-08",
-      "ts": "2026-12-08T17:06:37+00:00",
-      "queries": [
-        "data center financing billion"
       ]
     },
     {
@@ -877,6 +867,16 @@
       ]
     },
     {
+      "title": "Goldman Sachs: US Data Center Power Capacity to Add Another 52 GW by 2028 as Backlash Fails to Halt AI Expansion - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SejJ4RUJNN2xIcUN0LUxSazgzZGplUmZKbVZTQk51VjhwWngxZG5DTGx6UjRIQ2FQV2NRMWk1b0FYUnd2M0tGMVRmTTZFNHE4Y05kQnE2U3BGd2czLWhnZmlGaEVseHc1OFNQZ0JFNGRtbThzaWc?oc=5",
+      "published": "2026-11-25",
+      "ts": "2026-11-25T08:00:00+00:00",
+      "queries": [
+        "data center construction gigawatt"
+      ]
+    },
+    {
       "title": "AI Debt Insurance Costs Hit Records as Oracle, CoreWeave Default Fears Mount - BigGo Finance",
       "source": "BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBZ3pFSlB4UjFqU3RQMWtMY29NdzUtSnNqRjlSY3lsVFR4Y1BMQXROeGdiaUwtOFdDYnBIQll6dnhYU3IwVFZJcXNJU0luOGtPeWRCZVB5ckI3TmQ1ZFJRbXRJd3B0bG92NWRrd25HLTNrUUtVMEE?oc=5",
@@ -1068,6 +1068,16 @@
       ]
     },
     {
+      "title": "US data center construction starts fell 28% in the third quarter after a record spring, Cleanview says - MLQ.ai",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa0ttazZCVlhlMWpNMllaVXA1d1ZIX0Y2QnktZm05Y0ZIV0tMRGVRM0ZsZWkxSlVOZ1BscU5pRVNnWWdQdENVYk1hcXlZbFJYek4wZE02XzFiTXpsOWVpRUdaOWZ4ZEhFS3JzZVV5bE5tb24yMXJWRlBzc2ZLTmpRWGNiaFJMZ0tfQmt6bE5ibWpYbXE2UmRSclJQUUR3NUZXRmhDSWYtZmhHekJVaUdfUjlTUHJTWThmSXYtRUVn?oc=5",
+      "published": "2026-11-18",
+      "ts": "2026-11-18T08:00:00+00:00",
+      "queries": [
+        "data center construction gigawatt"
+      ]
+    },
+    {
       "title": "Amazon’s CEO Says Pulling Back on Data Centers Would Be a “Historic Mistake” - Yahoo Finance",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN1g4SDNaZTNsZll6R01uZjVGckhZb1B3M2p0Q2dKa0NPQ1oyYUFaRnpFSFMwSTNINWNuS3VSZThkOEE0b3ZFTTB6RGtnb0VLanQwZ25ibmlCem13NS1rbFdCZkR2TWZ0dDZPZ2Fya1BLMVpTaThHa1ZTWllpa25yM2NQN1dYLVBIY0V1MDNJVVVWdFd5eTdJ?oc=5",
@@ -1195,16 +1205,6 @@
       "ts": "2026-11-16T08:00:00+00:00",
       "queries": [
         "AI infrastructure funding gap"
-      ]
-    },
-    {
-      "title": "Weekend - Blackstone’s QTS cuts AI data center debt sale 60% as investors push back on pricing - investingLive",
-      "source": "investingLive",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2tnOFg4MFNKSmFHLVEwT0ZCVzd6bGNsRDlMZnd3dXJCRS1zUlZmQ0xHY0FEcnhoN0w3eUdCOUtSNVNzOFFSWk1zYWRQVF9GSlhvbno3VDBiaWhxdlNGRjRueGo0M25HOC1zNkdKcU5GTUhqdERtMlgtVWh4VS1IT1F0ZW9lNjZ6Tl92ekJJaFNBbWVSbGFIVi0teTRXNlFzZ0dyTmFxQy1tLXJvcHZYSE15d0NtLUVwUU1yUEVHbXhUTkE?oc=5",
-      "published": "2026-11-15",
-      "ts": "2026-11-15T08:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
       ]
     }
   ]
