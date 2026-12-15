@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 20:00 UTC",
+  "updated_at": "2026-12-15 20:04 UTC",
   "count": 120,
   "items": [
     {
@@ -68,16 +68,6 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2xYQXhvMkY5Y1BJWlJMNG5LTkp4d2thWVNpTjVUSWhFaHVDT01MN3Rqa042WkpuYU96N1Bqb0hCckxUU3FvQ2VBeFl0LUd5c1RvaGZXdk0yaFlJQWEwSUVRMTlPYkY2d1FKWTB1X09fbWtLZWMyWEJZYy1pb2RkWEMwdUJJSnJNNUJRY0RiRDBNaTZGUnNJZEVmLUUtcFJFVjBhUlhlbkhRclE4YnpUNkZ5S3E?oc=5",
       "published": "2026-12-15",
       "ts": "2026-12-15T14:27:22+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
-      "title": "JPMorgan sees chip financing at 4 times data center needs by 2031 - Cryptopolitan",
-      "source": "Cryptopolitan",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcEpiQ3FUVkl2MnBrdlRYN2ZjXzlYUnlZYUhKWURSd2JMZ2MtaXByTEJzb2h6cEh3TEVkM0RCY3dFem1XaEpVWFJ3UVgwQ2lwQzM4ZHN4bS14LVFiTVhhU0JyWWU5NGVUMU1LV0lqTVl6N3hhSW43RTRZMjQ1V29XOA?oc=5",
-      "published": "2026-12-15",
-      "ts": "2026-12-15T12:30:54+00:00",
       "queries": [
         "data center financing billion"
       ]
@@ -1209,6 +1199,16 @@
       "ts": "2026-11-19T08:00:00+00:00",
       "queries": [
         "data center financing billion"
+      ]
+    },
+    {
+      "title": "CoreWeave Just Dropped 25% in a Month. Will CRWV Stock Hit $40 or $50 First? - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV0J0am9yMVd3dTdnblVMdHcxbFRTcGd2SHNIQUs5bi1BcFdmRS1RRHZ1UXBIa3NHb05ZS0xLdEVaVGVEdmxINHR3UVlsWktXZDNIQ2lrLTlxV09ucW1KLTl4UHRQc2dqTG5CUHBqVzJHY0RfalNQSGs4UGZXUWdnUUk1OHdmM09tQlhieU45S05CMS1rR2t3TGVtTmNsbUVPSnRNQTNHN0VUelF3dWF1WXd1N2RZZw?oc=5",
+      "published": "2026-11-19",
+      "ts": "2026-11-19T08:00:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
       ]
     }
   ]
