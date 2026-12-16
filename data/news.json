@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 12:08 UTC",
+  "updated_at": "2026-12-16 12:38 UTC",
   "count": 120,
   "items": [
     {
@@ -155,6 +155,16 @@
       ]
     },
     {
+      "title": "Cost of insuring Big Tech debt dips after Oracle earnings. CoreWeave is an exception. - Oninvest",
+      "source": "Oninvest",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM041QzBpNHA4X1NHOWNPWFRST28xRTJ2YXFTMVliVk5Gc1Q3YlVuOGk0QTB2aHhVcDhnblBLemMtSUNDYURPSVNLQlhnc1AzVUZFb0dCZUlod3lSTkdhMVF5YjZVWkcydUVLdXI4WHUxMGRSaDBiQndqSjZJZE1mMmVKcHBNY2NKVlJmSmkzdmg0UDRrOGFCRlFRMm51TzV3aEVHNHBrTTVQSlZwR2toLUgxakRIZw?oc=5",
+      "published": "2026-12-15",
+      "ts": "2026-12-15T19:27:28+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
       "title": "Anthropic’s $12.7 Billion Buying Catalyst Is Coming—Will It Be Enough? - TradingView",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZzBvOTBiM1FzbUJ5ckxuQTB3YndUYzdiNGx0ZDRZeVdJTDA4SzJIenhOZXlCUU4tclBkYlRJSnNUUEh0ODlMQmdSN3BxY2w1TmswTVJrZGtWNm9sdDVtSnF0NXB6cTlzeTlMSlRCSlBLWG41VXVuSDBLTGpDMjN3dXZnNGRRYV9KRXhlNGlWekUteEJGaXN3emdrUTJYX3JnV3pwX1BMVWNzbkh1OUNqYXhjdWt5ZjI5aHdGZ1VIUWltOTJVT0hwMA?oc=5",
@@ -162,16 +172,6 @@
       "ts": "2026-12-15T19:15:00+00:00",
       "queries": [
         "data center financing billion"
-      ]
-    },
-    {
-      "title": "Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First - TIKR.com",
-      "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc3VfcGRDVlo0dnNLa1pPUExTUGxzOGNIVVVOeVdZS05mUXdzOEZnSTVwbkRCOF91T192LVBidDFkSUdMa05IRW91S0N4N2VuUVZFcE1oSDJHOWhlZ3VoYV9kSi1aSFh2dlhndE00WDBiUFlLSmZ2OTJ6ZGJkUG9iVk1TSHJPeU5rNks4aHVFSHpGT3Fxdm5XNUFDYzJYWGlxLU9IQjM1TC1hbUdEQnZCb1lkNzZnNGlHLV9fZC10djNsbEZQekE?oc=5",
-      "published": "2026-12-15",
-      "ts": "2026-12-15T18:25:45+00:00",
-      "queries": [
-        "Microsoft OR Amazon OR Google OR Meta data center capex"
       ]
     },
     {
@@ -192,16 +192,6 @@
       "ts": "2026-12-15T17:08:00+00:00",
       "queries": [
         "data center financing billion"
-      ]
-    },
-    {
-      "title": "Data center capex jumps 95% in Q3 on strong AI infrastructure deployments - Lightwave Online",
-      "source": "Lightwave Online",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVFJGY0FBNWVYWHF4WUhjbzZ0aEpMOF9sdXcyN1FVWlhCZzJmeWR5WlVJeFJBSUhQQU5iTURBR0ZZX3BabWVKVlByM215TzN1RWhIR3hiZm01LWxrOVVXMERCVjNOc1RYTlNNalk1M0tVSUFTTmh6RnlFZWVxeGlTZ3hQUGVDRUF1dDJqVWxZVTYzTjJiZFBvNkRQZXJYWU90Um84Q1hRVXRHdVF4S2lrQll0bFFkM0htX3hpOWpieFQ?oc=5",
-      "published": "2026-12-15",
-      "ts": "2026-12-15T16:14:17+00:00",
-      "queries": [
-        "Microsoft OR Amazon OR Google OR Meta data center capex"
       ]
     },
     {
@@ -241,8 +231,7 @@
       "published": "2026-12-15",
       "ts": "2026-12-15T06:35:02+00:00",
       "queries": [
-        "hyperscaler capex data center",
-        "Microsoft OR Amazon OR Google OR Meta data center capex"
+        "hyperscaler capex data center"
       ]
     },
     {
@@ -368,16 +357,6 @@
       ]
     },
     {
-      "title": "AI Data Center Debt Surges, Raising Risks for Investors - Forbes",
-      "source": "Forbes",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcVV4Z1h0aWtxdG5NUUJtc0Z6UXc1WXZhNGYya0FyT01XbWhGakZCbFM0c0hXNmpGcjN5T2pvQW14MnpVeGFkMmlwTEVyd3F2SEVKVEJBeXhFSU03R2RDYXg3a3FNZWYxRkZlNTRQcjRFbEMzVGw5NUVaaldtUjRFUEpfVEo4aGFOUkhMYlZyM1hYeG0tc2lFUW9qdUxPMXQx?oc=5",
-      "published": "2026-12-14",
-      "ts": "2026-12-14T14:29:21+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
       "title": "Data Center Insurers Weigh Catastrophe Bonds to Offload Risks - Bloomberg.com",
       "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ01JSEEwYUQzc1ZPQ2V1RDFQQ0FrZElfUjVhS0lHUkxkS1MwRkRHQWFMc3VYR05WelNrcDh4Vnpxb3pId3cxYUJUVzFFSFpHZFpGLXZvMFhNdkI3TFlhWnFPVzBsbWhQeWpQdDNQTEExQjFRaVQ0U09pc3V3VElhNVhMb0ZxMXRCcXRuUW9OUUFKZGlLTGJpMngxa1dDTFVCLU12ekpRZ0J5WUV1WkJZVmpB?oc=5",
@@ -385,6 +364,16 @@
       "ts": "2026-12-14T13:20:41+00:00",
       "queries": [
         "AI data center bond issuance"
+      ]
+    },
+    {
+      "title": "TeraWulf Announces Proposed $5.25 Billion Senior Secured Notes Offering to Finance Kentucky Data Center Development - Quiver Quantitative",
+      "source": "Quiver Quantitative",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPM2FwUE8wS0s5NlgyTkV3enotOHU4VEVtSUVwWlc0b1RkVkRUMGJ5RExWWmtvYkt4RlFzeVdqN3FWZmpxZVROUHEwTWpKLXpKbU51bWZmNDBObEdhTkxlZVU1dnB3bkNvb0FpMEZvM3E3WDE0V00tc0ZnZEtrMEhjdHVhaXB2N0I2TXQtMDlSR1JjYTBfblkwSEpMZGE5SVc3bUppSnhuaHVpUzQwVFVtMUl6ZzN1N09WTUxsYkJ2ZmpJalN6Y2d4V3ZnSU5aMElMNFQtdE5kY0RRNWhMSDhiNVNDdS0?oc=5",
+      "published": "2026-12-14",
+      "ts": "2026-12-14T12:30:00+00:00",
+      "queries": [
+        "data center financing billion"
       ]
     },
     {
@@ -405,26 +394,6 @@
       "ts": "2026-12-14T05:54:55+00:00",
       "queries": [
         "hyperscaler capex data center"
-      ]
-    },
-    {
-      "title": "Don’t rule out Asian chipmakers just yet - Bilyonaryo Business",
-      "source": "Bilyonaryo Business",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KUkg2X0hRc1JLcTFvZ1k3b1RWZ1BkdEVBSU1WakZqVnM0QkJLNWc2S2hxb2RxZDdWOFBZU3lFVjR3V01PdXgxU0hzR3Z2MU53VVlqRWVJbG54M1dURXVCZm9KZzhNSlFNUDJKNUo1ZGE?oc=5",
-      "published": "2026-12-14",
-      "ts": "2026-12-14T03:49:02+00:00",
-      "queries": [
-        "Microsoft OR Amazon OR Google OR Meta data center capex"
-      ]
-    },
-    {
-      "title": "Rising data center spending may support Samsung and SK Hynix despite AI capex worries - Crypto Briefing",
-      "source": "Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yUlpvVG9DU0lqZWNidG1MMVBVVWxDaU1WczZpcFZ1M2hZRlBneGxvc3NtNmhQdVBZMmJlOTVrNWlnT0Z6RG9jTHFGSVJUaVNFRTh6eE9YVVpiTktpdTY5VkRBd0ptLUdtbnVWM0ktc1RMX1Z6bXc4?oc=5",
-      "published": "2026-12-14",
-      "ts": "2026-12-14T00:07:17+00:00",
-      "queries": [
-        "Microsoft OR Amazon OR Google OR Meta data center capex"
       ]
     },
     {
@@ -649,6 +618,16 @@
       ]
     },
     {
+      "title": "APLD Stock Drops Overnight: Applied Digital Prices $1.49B In Debt To Build Louisiana AI Data Center - TradingView",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRXpBU2hqZmtPNjZudmdYU2tEQUFTbk1kaEVpdmktc0hVS2ZvX1lWLXRaaWJTS09mSTVXQWRVVUhUVVN3UjlFMktoS1JDcUtmdW9pQUszOXFlUXVCamdRWGdkcUNERENIa2o2dUtTZ3VCR2NWMG9VNk44dmVxZVE2bG5JMXFORnA5LTVlSDNWeHpYdXdkM015Y0FxVzdEeGFjcWZoYXlnNV9KVzZINXQ0NURVbDREUWxBbUFHbElHYmhNdVNVWXhRRFFKU3lBenhyTEZaNkFDVlZLdmVvZXdrMWVXbDRsMTlCRjIzMFJFdw?oc=5",
+      "published": "2026-12-09",
+      "ts": "2026-12-09T08:33:41+00:00",
+      "queries": [
+        "AI data center bond issuance"
+      ]
+    },
+    {
       "title": "Morningstar DBRS: Strong Demand Keeps Hyperscalers in Buildout Mode - Morningstar",
       "source": "Morningstar",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUDJwOEVoVkxpbUc0U1hsSmtVMklTS2J2amJiNjRwWGp3bEhMYVBMUWVRamhZZW9uTGozMDJOZ0ZjOXhtQVZtTE44Z3M4UEdwNDQwWVZIOEZNeXBLU19DLW9GOVowQVZSb200TzJVZmU3S1VVUHZIa1dDUWxLQ0psNm5YWG5JYlIxNHA4N1lIV1dpaERaVEl0b1B1NkNjWVBocXN3OVM4T01mb3pa?oc=5",
@@ -730,6 +709,16 @@
       ]
     },
     {
+      "title": "Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHRMdkFBM2VXTUlpb2ZaTlpGMi1ZS2pWWkdybHc0cUkwRnMtcDhJOVRBaEVhRzVSWmZ3SjBaWHRTSWkwQ24wWFFCZUcxR2pGVFM3bXhKc1lKRGQ3TTRxdDI4VWJveGRHVnEwUGg2SEJpRHRBZWxHcmdULUNTd201OTdzNXBaanNZNU4zZ0xfNlNwODFZRGd0b3MxM2FYbkdzY18tVzZTeHl6MHB3WDhzWkxEOWM?oc=5",
+      "published": "2026-12-07",
+      "ts": "2026-12-07T08:00:00+00:00",
+      "queries": [
+        "AI data center bond issuance"
+      ]
+    },
+    {
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing - Reuters",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5",
@@ -741,31 +730,11 @@
       ]
     },
     {
-      "title": "Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHRMdkFBM2VXTUlpb2ZaTlpGMi1ZS2pWWkdybHc0cUkwRnMtcDhJOVRBaEVhRzVSWmZ3SjBaWHRTSWkwQ24wWFFCZUcxR2pGVFM3bXhKc1lKRGQ3TTRxdDI4VWJveGRHVnEwUGg2SEJpRHRBZWxHcmdULUNTd201OTdzNXBaanNZNU4zZ0xfNlNwODFZRGd0b3MxM2FYbkdzY18tVzZTeHl6MHB3WDhzWkxEOWM?oc=5",
-      "published": "2026-12-07",
-      "ts": "2026-12-07T08:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
       "title": "In AI Tug of War, US Bond Investors Gain Ground - Bloomberg.com",
       "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1VhbktYOHM4ZklOeFVNYmQ4RnltR2VWUl9GYlJyUXY3TGlrU2RKU0VycTRKRDhENWkxc21SZFVnMlZ4c2pXNDFnNnFLdnR6YVA0T0tTQjEtcWFoMVd2YW1xbDM2d3UyMGFaZTg1MWs4M3VURmZRX0NkR1l1VnppVUdWVndCazNTWUVIeGg1THNxVlNfYTREZVE1VUNQTmpDTjZXZzFFY1FIdVppZm9KSQ?oc=5",
       "published": "2026-12-05",
       "ts": "2026-12-05T08:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
-      "title": "Why the Data Center Bond Drought Puts Bridge Loans in Focus - The Information",
-      "source": "The Information",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUF9aVFFkdURjUm9wMXNOaFZXaTAyX1lhTndXU2RsNkZURTVuVXVDYl9jeUt5YnROdC1zN1ZoMi1TLUprcnM4S1pGa3FFbzBBVzU4M1BSOHJYYVJwQWNjRnNiNlRGTjB3aXZVLW9VeXdQTlJVZFJpa2NQNHJHdFQ3bEY0d2lnbmNlT05WTHotZUVhM1pLOHRaYzdWRi04aWZEckI4RDQzNGdvTF82bUFTTHBJZUxzdw?oc=5",
-      "published": "2026-12-04",
-      "ts": "2026-12-04T08:00:00+00:00",
       "queries": [
         "AI data center bond issuance"
       ]
@@ -861,14 +830,13 @@
       ]
     },
     {
-      "title": "Moody’s: $1tn in capex for AI buildout in 2027 amid growing debt concerns - Data Center Dynamics",
-      "source": "Data Center Dynamics",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXd2c3k2TlVWbm9VaU9ZTmY2Z2pMZGhHME5WNjdfN2hEbkJLaExySUwzblpNM3BKWVlGR1Q1RERKNE9rU19VQWxCTm9kdGtzemEzY0FsQUtOQkN1T3JQUU9yMWN1TWs4R0xaNGw5akFzdUZtZ0trNDJNVHNWVElvQ3k0VEM0SG4xcHAxQWd3SWdIZjZqRVdmWWhnN1g1NHRuZDZCRGZ3cDVHRDdGWGRianBYTkE?oc=5",
-      "published": "2026-12-01",
-      "ts": "2026-12-01T08:00:00+00:00",
+      "title": "AI Bond Sell-Off Intensifies Credit Divergence: Data Centers at the Eye of the Storm as Investors Scrutinize Profitability and Project Risks - 富途牛牛",
+      "source": "富途牛牛",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZG1oMXpxT3N6RTYwQ21TVThyVW1ScHlCZnZXdlplVGV3cHRaZ1ZhQkxRLWlJS2NBUkdYczJOXzZRaXhTUzZReFNNanUwYXZKTmJ4Sy1sUVU0N0k3NUNyZm9LXzFZRW1OZTZERTNwb3JtY0tmVmkwbFh3MWJQZTFZMVhCTDg1QlcwTnZvQm42eG5JQjN3T2tTMmpvOTlfLWVVREt1ZFpVTVk?oc=5",
+      "published": "2026-12-02",
+      "ts": "2026-12-02T07:40:49+00:00",
       "queries": [
-        "hyperscaler capex data center",
-        "Microsoft OR Amazon OR Google OR Meta data center capex"
+        "AI data center bond issuance"
       ]
     },
     {
@@ -994,6 +962,16 @@
       ]
     },
     {
+      "title": "GS breaks ground on 1.2 GW AI data center in South Korea - Chosunbiz",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd0ZXeTVETm5UTFBadWt6QTBOZmMwMjJLcHZ1c2F6Q3Y3ZEw2c2lFS3Z2RDc2bmZ2UzlQRlphRGx2X0JWcDBpM1RCc2JxbmpXYzM3UXNRenRKUUJ2MG55eFZDS1E3czFnN0J5Vy1fMkNRZV9RQVlKRUdWdU44TnFHS3FR0gGWAUFVX3lxTE1wMjNmbi0wYk5pcFR6d1VrdTY5aHRESU9fYVRJaVptV3daTEs0bVRZWDgwb04tTTJIb3ZiM0NyUUt3M3JjcVZDMTNydUhGNlRUNDlrc3ZqLUdwaUNyN0tVQmZGSlU3NnlBWVdBSFRuem5CSU5IX0NNSHJNdXk2UTlSQ1JnakU5dFNuZ3FuM280V1hzTVNVQQ?oc=5",
+      "published": "2026-11-28",
+      "ts": "2026-11-28T08:00:00+00:00",
+      "queries": [
+        "data center construction gigawatt"
+      ]
+    },
+    {
       "title": "The Cost of Insuring SpaceX and Oracle Against Default Just Hit Record Highs. Wall Street Is Pricing Their Debt Like Junk. - 24/7 Wall St.",
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcWdjWDVyc1dybjVJbWYwTVp3T3JKaXgyU0JaclZFUVVwTmJKcXYyYWZaQ1k4V192djlZdEQ0YXFnNmFqeFppd21MQ2pnSGQ3b3VvUUR2OVdLM1pkN2NWM3FkeHRGVHZVdW9TUHV3QjA0UVNDYm44X21kOGxfaXNkdWxwU2JjZE50TWFFdG9nY1FLT3VIeFhEVUxNWTA1X3JXLV95MkF1SjJ2NVVBQXY3YVVjdTdnd0duaWFYRFdjMFd4RERBajg3WmZELVVha3B5Y2hOang0MTFRa203emYtM0w1VFlOdllPQmotUEs1NkY2Xzl0a19z?oc=5",
@@ -1041,26 +1019,6 @@
       "ts": "2026-11-27T08:00:00+00:00",
       "queries": [
         "data center construction gigawatt"
-      ]
-    },
-    {
-      "title": "Can Microsoft Stock Sustain Margins as AI Data Center Spending Climbs? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM21CS0tVOW14amJHYmpEdlFHbEEtVDc4MzROeGVXSzR1OGRCVjJfOUh1ZDFYVzVLdDNVLUJnNjRnUU1ZVjRjSTNCS2lGM2tXMktPNzdvSVR0VEw0RDJTYW13SVZtS0p0bF9tWkM1bVlqUkxjMDJMSXhpb3lia2oyY2Q1aTRDTndYWFVZemNmcXhhc083QlNEdFQtZkZWLVhl?oc=5",
-      "published": "2026-11-27",
-      "ts": "2026-11-27T08:00:00+00:00",
-      "queries": [
-        "Microsoft OR Amazon OR Google OR Meta data center capex"
-      ]
-    },
-    {
-      "title": "Amazon’s AWS Profit Rose 55%. Can It Absorb a $220 Billion Capex Bill? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0x0d2FpdVFabkFNQzlWSmJvNkFrYUluaDE3YnZSYnptSEM4RkZRMkRmc2xHaFpXZGJSUk1MRTVVa2ZrSndWVnc4UmItU0xHNkZpSUNYRzFRM092VWhkejl4UThmXzRKTmc1b2gwSF81TjE3ZjFXZnFrMmpmazN0dHlFenBFTkZ0OTNpeVBGRDRXUWlM?oc=5",
-      "published": "2026-11-27",
-      "ts": "2026-11-27T08:00:00+00:00",
-      "queries": [
-        "Microsoft OR Amazon OR Google OR Meta data center capex"
       ]
     },
     {
@@ -1154,6 +1112,16 @@
       ]
     },
     {
+      "title": "Goldman Sachs: US Data Center Power Capacity to Add Another 52 GW by 2028 as Backlash Fails to Halt AI Expansion - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SejJ4RUJNN2xIcUN0LUxSazgzZGplUmZKbVZTQk51VjhwWngxZG5DTGx6UjRIQ2FQV2NRMWk1b0FYUnd2M0tGMVRmTTZFNHE4Y05kQnE2U3BGd2czLWhnZmlGaEVseHc1OFNQZ0JFNGRtbThzaWc?oc=5",
+      "published": "2026-11-25",
+      "ts": "2026-11-25T08:00:00+00:00",
+      "queries": [
+        "data center construction gigawatt"
+      ]
+    },
+    {
       "title": "AI credit risk mounts as CDS spreads for Oracle, CoreWeave hit record levels (ORCL:NYSE) - Seeking Alpha",
       "source": "Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMXN0Yzl3cnhUM3BUcDVWTS1HamZrMlpRZVVLaE5uSEVSVGVrbjQ1bU9JRS1VR1RfYThmaGhveThQNmhxTm9GWG51SEMtQzhHNV9lYW5vaHhQVkZMZG9EMklxd1h4aTZYeHhxN0E5TUN1OUY3Y3FQY25DUElHeHlNZVUxN0cwN2pHM29VTzdKaEw5LWx3blJ3TC04M3RNY0twWDNoRU5aVkJwNlRjNGhNTzhkbw?oc=5",
@@ -1209,6 +1177,36 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWXJqOEtWM01YN2JHSlFKb3E4aERjWFNOX041OXRBNTIxVW43NThjczFHOUlwa0JuVll5bERENGZleEYySXlyd0VPYXRxWUNwY1Aza0dyYzlKblUwSERJMWhCSXNVLVNxbEMxRkNMY2otcC1qdmwwRUkybkxVUEMzLWFXblZWczN6TGoyWVhWWkJ5MVlqM05xSGhB?oc=5",
       "published": "2026-11-25",
       "ts": "2026-11-25T08:00:00+00:00",
+      "queries": [
+        "AI infrastructure funding gap"
+      ]
+    },
+    {
+      "title": "Data centre financing: Will the growth continue? - LSEG",
+      "source": "LSEG",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUy1zREUxWnRWVjFkQkZGRUJVSWdQdjFubU5fSUFGWjRZdEFXRDZlRV9PMDZtajE3TFVvN0JzYkl2SkFvTUszdGR2NWhrNDYwa2JTdjMxWExOaW5QQ0hockkzSDRKUVZacWw3VlBqcVpyeWJXRGtjZnB0aVBXNXlwSWYyNS16QWxQS2pfZHRfenNTQ3AzLVhIU09n?oc=5",
+      "published": "2026-11-24",
+      "ts": "2026-11-24T08:00:00+00:00",
+      "queries": [
+        "hyperscaler capex data center"
+      ]
+    },
+    {
+      "title": "The Data Center Financing Gap: 5-Year Servers, 30-Year Buildings - Forbes",
+      "source": "Forbes",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXJLWnFDNFFnVnpsV1Z1SE1Wci1VdWJKMkJTOWRtbHBHQUFTWG1vSjIxRUhtUlZ4SEpnOGZ1ODJIV2lqRF81RVZUdDhzQ1BlNFZtZ29tRXRFM0tIaHJueVFMSThScTRDWnNVc1FHRndKSWVxOEY0NnVpczhPY08wZk9xTl9oY0dpb0xXdG02UXRlZ2tWU1B3WTB2dVFUaGlwNXZRZFB3Q3o3bXJrY0U3WUhpMjZDSW1xc3BSZWgyVlM4OEpT?oc=5",
+      "published": "2026-11-24",
+      "ts": "2026-11-24T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
+      ]
+    },
+    {
+      "title": "Meritz Securities: Don't Buy Semiconductor Stocks Just Because They're Cheap — AI Funding Gap Is the Bottleneck - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwcFdyQ3ptYU1nY2RWeTV4RzR1NXkxUGRxV2VJcTNWbk9WY1h6X2Y5NnlJdFEwcUxmYjhDYzdsMjQ1Skx6aHpRWUlVMU5xZjcyNXFJakNEd3k2ZjNKYkg2c1VvbHNHY2V5YWxUeXNQUldnWVRJOGc?oc=5",
+      "published": "2026-11-23",
+      "ts": "2026-11-23T18:16:00+00:00",
       "queries": [
         "AI infrastructure funding gap"
       ]
