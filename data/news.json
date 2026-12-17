@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 06:50 UTC",
+  "updated_at": "2026-12-17 06:57 UTC",
   "count": 120,
   "items": [
     {
@@ -366,6 +366,16 @@
       ]
     },
     {
+      "title": "JPMorgan sees chip financing at 4 times data center needs by 2031 - Cryptopolitan",
+      "source": "Cryptopolitan",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcEpiQ3FUVkl2MnBrdlRYN2ZjXzlYUnlZYUhKWURSd2JMZ2MtaXByTEJzb2h6cEh3TEVkM0RCY3dFem1XaEpVWFJ3UVgwQ2lwQzM4ZHN4bS14LVFiTVhhU0JyWWU5NGVUMU1LV0lqTVl6N3hhSW43RTRZMjQ1V29XOA?oc=5",
+      "published": "2026-12-15",
+      "ts": "2026-12-15T12:30:54+00:00",
+      "queries": [
+        "data center financing billion"
+      ]
+    },
+    {
       "title": "[Insights] U.S. AI Debt Surges, Threatening South Korea Semiconductor Boom - Businesskorea",
       "source": "Businesskorea",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iLTRHUVhYUzUwYkhzRS00QzNEUWlwRGM0VkpOeHRRczNLYXJ3SFlsRTVENVFVSlMyVUR3OFREdTFYYXVHc0d3UWZJbUo0UU1XdWNLRGZzcUJwMHYxTi1wcTVmSjR0YVVZdVRsUXhQOWpuaVh4?oc=5",
@@ -521,9 +531,9 @@
     {
       "title": "“No AI Company Is Too Big to Fail,” Says Sen. Adam Schiff. CoreWeave and Oracle Shouldn’t Count on Washington - TIKR.com",
       "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjVZbi1BeFlhUFdkNUx6RW9XSFVHUTJoVzExdW5sQTRkYXpRTGxsYXRINnhmWkM2TS1RU2sxcS1qaTV1Snd0bDZjWk4tSGs3V1U3eEtST1hKSFI3TnJSSGp6bFZhc3J6elMxbnRCOTFPdW9WMlQzNUVYRVJITW9zU1dYNGkzOEVDQ2tXbXU4ZldJRThtV0pEQVh5ZUppMk1YckkzcHhZaTJ3TTBpam5fNjhDMGUtZEptZF9DbU8tVkJJdFQ1M1hIZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNR01YSk95YnB5VkpXSFRlZl9QSHZLcHRYazN0VHQ0SmN4bXdFYzVkV0JmS29oamJkR2p0TmtlVG1sRmFvQ1U1b3gzTXBrMm1DSmtIX0VJYlI5WVFJbG9MNE5vQXBwZEZ6bkVhTUE3MU01WGh6b0pLVmlYcWw0dUVndElEb1Rid0JJc3R3VWwwbDJ4WkMzaUhlbzF2dHRITEZWQVptMW5LNVNxWkk0ckZ5Z2RBTXdtQlpiX0NwdTZKdGtfbTMxMkRDMW5qd2xRTktTT0xZM0E5bXRycHlRY1lWN2Rvc3l6MEdMOWdjUEM1ZW1mM2Jrd0VjX2NiZGI0NHM?oc=5",
       "published": "2026-12-13",
-      "ts": "2026-12-13T22:20:18+00:00",
+      "ts": "2026-12-13T22:10:34+00:00",
       "queries": [
         "Oracle CoreWeave data center debt"
       ]
@@ -576,6 +586,16 @@
       "ts": "2026-12-12T16:49:00+00:00",
       "queries": [
         "AI data center bond issuance"
+      ]
+    },
+    {
+      "title": "Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYzMtb1ppV1BEUE9CZm5QOENjR2VOUW5zcjBFUGhVbEFLU2tWNFhJM2dPX2g1MElna18zRzhkcHd0MG80Y0ZzcDFBdzU5QWhaMWwwVFpZTjg2a0pkNk9PVFMtTE1rMllYamZZcllfRnNPMW8yVDFsaFlRSHhobEtvUGlEeXlqSWliYW9Pdk5ESXhUbmc?oc=5",
+      "published": "2026-12-12",
+      "ts": "2026-12-12T10:00:00+00:00",
+      "queries": [
+        "data center financing billion"
       ]
     },
     {
@@ -768,16 +788,6 @@
       "ts": "2026-12-07T21:56:07+00:00",
       "queries": [
         "AI data center bond issuance"
-      ]
-    },
-    {
-      "title": "Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjkwbDh2TVhkRVBkYXNYRnpfLW5LR0NUVEg0Wnoyb0JMS1BaRVBQNmx2ZS1QLUtzbnU4QVZ2V1dDaTRVQnVTTDROMW11T09GMVJRU213MmRwR1otVnFhVWJiSEpEdnlPZ0VnZ2VYUkRPMHdtb0pMOTRmWTV4Ny1pZV9EaDdvS0RMSVBDRE9JX0x6MTA1ZVJZOVdoaEVxVDJzdWlCXw?oc=5",
-      "published": "2026-12-07",
-      "ts": "2026-12-07T08:00:00+00:00",
-      "queries": [
-        "hyperscaler capex data center"
       ]
     },
     {
@@ -1021,8 +1031,7 @@
       "ts": "2026-12-01T08:00:00+00:00",
       "queries": [
         "AI data center bond issuance",
-        "data center financing billion",
-        "Oracle CoreWeave data center debt"
+        "data center financing billion"
       ]
     },
     {
@@ -1053,16 +1062,6 @@
       "ts": "2026-12-01T08:00:00+00:00",
       "queries": [
         "data center financing billion"
-      ]
-    },
-    {
-      "title": "IREN Stock Plunges 38% as $6 Billion Funding Gap Raises AI Growth Fears - TradingView",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa29KZkVETVM2emJrN05SREc0aXZCUms3c3FzUWlSOXRBOFUxVVRsMkNFbmhHejhoZEw2Q2lwMi1qLWRzTkRuanJlV0ZLZFJxT05VUjNJdHdxdlZ1WUdYU2gtNGVFc0oxN0haOEdVUGxTQnNtV0o1YncxOGRINTB1Y3ctTjdtV3J6bHhORTk5OWhXYzFubV91UmI2aGdOdnRXMEV2UjIySEJVVVZ3bFM1Vm9nelEtV3ZsY0lEZmdyanFIQmxVRkNQVQ?oc=5",
-      "published": "2026-12-01",
-      "ts": "2026-12-01T08:00:00+00:00",
-      "queries": [
-        "AI infrastructure funding gap"
       ]
     },
     {
