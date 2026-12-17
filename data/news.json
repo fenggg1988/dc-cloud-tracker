@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 06:48 UTC",
+  "updated_at": "2026-12-17 06:50 UTC",
   "count": 120,
   "items": [
     {
@@ -132,6 +132,16 @@
       "ts": "2026-12-16T17:25:00+00:00",
       "queries": [
         "data center financing billion"
+      ]
+    },
+    {
+      "title": "Is IREN (IREN) Undervalued After Fresh Coverage Put Funding Risks Back In Focus? - Simply Wall St",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3dpVjlTaHJ1SldjdTVFanhWSkhNa254bi1PUUsweXZXd1ljZlpRV1F0cjhJM0RGX3BBci1TWmY0REpocDZfYW1CeHFZZkRDUmNjWmRjQnRqZmtScUszSmowc2Q2dDRPRlEzOVRYQ3pfTEppUFVWcUtJc3F1VkcydEwwbmNSalhYa2pkSldMdE1qTFduY1VhOU0xckNTMzlBazhPekpMVk10MVc3TzdJVEdxbmk4cmtXMVV0U0tvOGHSAcYBQVVfeXFMTXFPYVlOSU16NkpMdFpGck9VUVNTOG4xamp0WHRRVHZmSkoxRFNCT1RITVlVUkRpTlVUc3dDazJSei1vaHVKQ2l1ZXh1Z1dNUnJpRnVKbFh1OWhzWDh6SkNUOXpBT3Y5LWY5M1IycTFYZHlWcnMwRkNiTGZnQkVQQzIwRlUwMXU2dFdKMkVZcjluRGFIZm0tR2J0aE85YlFyakRMUkdtWjYzTXItVzlDbkI0TkJYa2ZmeDBqZndSMDNLNkxDMTZR?oc=5",
+      "published": "2026-12-16",
+      "ts": "2026-12-16T17:11:20+00:00",
+      "queries": [
+        "AI infrastructure funding gap"
       ]
     },
     {
@@ -438,16 +448,6 @@
       ]
     },
     {
-      "title": "Oracle AI Infrastructure Revenue Surges 146%, but Free Cash Flow Deficit Widens 4.5-Fold - BigGo Finance",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yMS0zWGJoMDlyeTJ5QURodTI0NTZiTkhQdm5KVmI1aUx2cFN3LWpTbVp2WmNTd1hFSm9xZk1hLWtQR1pFa1ZfRW5aVVlkRWJJNjNkdFhuN0JITy02NU5nXzY4czJBU2FscVdNRlp1UHN6d0kzWlE?oc=5",
-      "published": "2026-12-14",
-      "ts": "2026-12-14T21:55:00+00:00",
-      "queries": [
-        "AI infrastructure funding gap"
-      ]
-    },
-    {
       "title": "Hyperscaler Cash Flow Turns Negative as AI Spending Doubles, and Lance Roberts Sees a 2028 Recovery - Energy News Beat",
       "source": "Energy News Beat",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMktwSjIzclRRRmc4OEI2NjFhN0RGMWtjY2lHQmxtNnhxdjRhaDFXaFF0SVpfVDBpdkdnRHFJelFKdmRuQktxWUNiak1WdmtuT2YzS21WMzJOV3E4LVJRNHlSWWFFYnRHcDF5cnRCNGdGUkw5TmtDbFM4LUIwZDBXUFB3ZXMyREZ0aTNZUlJBOUFkNkI5ODlTWlpWOUhVbXFwdUNTcXF2azBuWTBkOXZEMnpSaWpHT2dqWmFWNTFxTlJMOWV6cFQ4?oc=5",
@@ -521,9 +521,9 @@
     {
       "title": "“No AI Company Is Too Big to Fail,” Says Sen. Adam Schiff. CoreWeave and Oracle Shouldn’t Count on Washington - TIKR.com",
       "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNR01YSk95YnB5VkpXSFRlZl9QSHZLcHRYazN0VHQ0SmN4bXdFYzVkV0JmS29oamJkR2p0TmtlVG1sRmFvQ1U1b3gzTXBrMm1DSmtIX0VJYlI5WVFJbG9MNE5vQXBwZEZ6bkVhTUE3MU01WGh6b0pLVmlYcWw0dUVndElEb1Rid0JJc3R3VWwwbDJ4WkMzaUhlbzF2dHRITEZWQVptMW5LNVNxWkk0ckZ5Z2RBTXdtQlpiX0NwdTZKdGtfbTMxMkRDMW5qd2xRTktTT0xZM0E5bXRycHlRY1lWN2Rvc3l6MEdMOWdjUEM1ZW1mM2Jrd0VjX2NiZGI0NHM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjVZbi1BeFlhUFdkNUx6RW9XSFVHUTJoVzExdW5sQTRkYXpRTGxsYXRINnhmWkM2TS1RU2sxcS1qaTV1Snd0bDZjWk4tSGs3V1U3eEtST1hKSFI3TnJSSGp6bFZhc3J6elMxbnRCOTFPdW9WMlQzNUVYRVJITW9zU1dYNGkzOEVDQ2tXbXU4ZldJRThtV0pEQVh5ZUppMk1YckkzcHhZaTJ3TTBpam5fNjhDMGUtZEptZF9DbU8tVkJJdFQ1M1hIZw?oc=5",
       "published": "2026-12-13",
-      "ts": "2026-12-13T22:10:34+00:00",
+      "ts": "2026-12-13T22:20:18+00:00",
       "queries": [
         "Oracle CoreWeave data center debt"
       ]
@@ -751,16 +751,6 @@
       ]
     },
     {
-      "title": "Europe's AI buildout faces growing water infrastructure investment gap - Euronews.com",
-      "source": "Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0tuNWM0bms4WXM1SExUTGFQeEhUSzhoZllJVWdzSWpmNElXaFJRMHI1ck9TY3hNZWxGdTlsSGdPRk5qUjFBSGdHdDZ5SnNCcjd2MzZDVVFPNXBaREN4dV9RNV9fUzdPeFBibUxEZmpNd2ZYYmF0Y29OSThHU0hwNlpKY1RTYWMyUmViM0tGY05KdjVlejdweEo0Xy1hWThoekpBMmFjcG0?oc=5",
-      "published": "2026-12-08",
-      "ts": "2026-12-08T08:00:00+00:00",
-      "queries": [
-        "AI infrastructure funding gap"
-      ]
-    },
-    {
       "title": "Applied Digital Proposes $1.49B Debt Offering for Louisiana AI Data Center - TheEnergyMag",
       "source": "TheEnergyMag",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOUd3Rm9hNzFsN0h6MnA5WDVnZ3NDT3pfRXRRVUFyVGdVNXBaZGdMaGNnSGNuQ0poQnBwUXR6dDBIZEVtWlp4WkZISTlsMXVwczdVMTlwSUtQUExtOTlmSkJVOERaV3NVN1hnVmRNX2Q2Vk53T3RuQzBtNFZOUFRjMkt3d09vZw?oc=5",
@@ -778,6 +768,16 @@
       "ts": "2026-12-07T21:56:07+00:00",
       "queries": [
         "AI data center bond issuance"
+      ]
+    },
+    {
+      "title": "Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjkwbDh2TVhkRVBkYXNYRnpfLW5LR0NUVEg0Wnoyb0JMS1BaRVBQNmx2ZS1QLUtzbnU4QVZ2V1dDaTRVQnVTTDROMW11T09GMVJRU213MmRwR1otVnFhVWJiSEpEdnlPZ0VnZ2VYUkRPMHdtb0pMOTRmWTV4Ny1pZV9EaDdvS0RMSVBDRE9JX0x6MTA1ZVJZOVdoaEVxVDJzdWlCXw?oc=5",
+      "published": "2026-12-07",
+      "ts": "2026-12-07T08:00:00+00:00",
+      "queries": [
+        "hyperscaler capex data center"
       ]
     },
     {
@@ -1022,7 +1022,7 @@
       "queries": [
         "AI data center bond issuance",
         "data center financing billion",
-        "AI infrastructure funding gap"
+        "Oracle CoreWeave data center debt"
       ]
     },
     {
@@ -1053,6 +1053,16 @@
       "ts": "2026-12-01T08:00:00+00:00",
       "queries": [
         "data center financing billion"
+      ]
+    },
+    {
+      "title": "IREN Stock Plunges 38% as $6 Billion Funding Gap Raises AI Growth Fears - TradingView",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa29KZkVETVM2emJrN05SREc0aXZCUms3c3FzUWlSOXRBOFUxVVRsMkNFbmhHejhoZEw2Q2lwMi1qLWRzTkRuanJlV0ZLZFJxT05VUjNJdHdxdlZ1WUdYU2gtNGVFc0oxN0haOEdVUGxTQnNtV0o1YncxOGRINTB1Y3ctTjdtV3J6bHhORTk5OWhXYzFubV91UmI2aGdOdnRXMEV2UjIySEJVVVZ3bFM1Vm9nelEtV3ZsY0lEZmdyanFIQmxVRkNQVQ?oc=5",
+      "published": "2026-12-01",
+      "ts": "2026-12-01T08:00:00+00:00",
+      "queries": [
+        "AI infrastructure funding gap"
       ]
     },
     {
@@ -1133,16 +1143,6 @@
       "ts": "2026-11-29T08:00:00+00:00",
       "queries": [
         "data center construction gigawatt"
-      ]
-    },
-    {
-      "title": "Funding Gap Could Be A Game Changer For IREN Stock (IREN) - Webull",
-      "source": "Webull",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sU1dudGJxYTAyb3NSTlg3ejdFcFRoZUg4NEhMLWVWdHJONGhwNVA2Vk81VjczZF9IMV9yMkJiNWVZMVdpWldkaC1OV1VPMkFQVFVzTFBuZDU?oc=5",
-      "published": "2026-11-28",
-      "ts": "2026-11-28T14:07:41+00:00",
-      "queries": [
-        "AI infrastructure funding gap"
       ]
     },
     {
