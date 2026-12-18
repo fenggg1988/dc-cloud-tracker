@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 06:03 UTC",
+  "updated_at": "2026-12-18 06:06 UTC",
   "count": 120,
   "items": [
     {
@@ -231,16 +231,6 @@
       "ts": "2026-12-16T17:25:00+00:00",
       "queries": [
         "data center financing billion"
-      ]
-    },
-    {
-      "title": "Is IREN (IREN) Undervalued After Fresh Coverage Put Funding Risks Back In Focus? - Simply Wall St",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3dpVjlTaHJ1SldjdTVFanhWSkhNa254bi1PUUsweXZXd1ljZlpRV1F0cjhJM0RGX3BBci1TWmY0REpocDZfYW1CeHFZZkRDUmNjWmRjQnRqZmtScUszSmowc2Q2dDRPRlEzOVRYQ3pfTEppUFVWcUtJc3F1VkcydEwwbmNSalhYa2pkSldMdE1qTFduY1VhOU0xckNTMzlBazhPekpMVk10MVc3TzdJVEdxbmk4cmtXMVV0U0tvOGHSAcYBQVVfeXFMTXFPYVlOSU16NkpMdFpGck9VUVNTOG4xamp0WHRRVHZmSkoxRFNCT1RITVlVUkRpTlVUc3dDazJSei1vaHVKQ2l1ZXh1Z1dNUnJpRnVKbFh1OWhzWDh6SkNUOXpBT3Y5LWY5M1IycTFYZHlWcnMwRkNiTGZnQkVQQzIwRlUwMXU2dFdKMkVZcjluRGFIZm0tR2J0aE85YlFyakRMUkdtWjYzTXItVzlDbkI0TkJYa2ZmeDBqZndSMDNLNkxDMTZR?oc=5",
-      "published": "2026-12-16",
-      "ts": "2026-12-16T17:11:20+00:00",
-      "queries": [
-        "AI infrastructure funding gap"
       ]
     },
     {
@@ -851,6 +841,16 @@
       ]
     },
     {
+      "title": "J.P. Morgan says AI hyperscalers have $1.1 trillion funding gap - Blockspace Media",
+      "source": "Blockspace Media",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OX1U1SHFBLUJwNmxfUC1uMS1LZmdqc2tNWFhfM3Qwa0paNlFjblBGX2NUN1hPc3FtOUlSSzJBWWx3elZ1QVRkUnI5ZHBxU3FLN09aU0tzdU9ublJIQlhGMzFlZTFTb2t2QzNZZzZLanBXcC1CbGFj?oc=5",
+      "published": "2026-12-03",
+      "ts": "2026-12-03T14:36:32+00:00",
+      "queries": [
+        "AI infrastructure funding gap"
+      ]
+    },
+    {
       "title": "The AI data center boom is in your 401(k). Wall Street’s 2008 safeguards no longer apply - Fortune",
       "source": "Fortune",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeWRKRDROVlNXLVA3THdqMENoR3VZZlJBVGJ5Z1ZSNHp1c2w2cDlOcVBKZjREMTZadmhxQWFtdE52RXh4UGUwYXNuQ1VkaHlSMGRYc190MDY4OVhLeXBrYXl5cjUzZEZkMW5wZ2l4b2V5clVaa2x3c3lQTy1PQXJERg?oc=5",
@@ -1195,19 +1195,19 @@
       ]
     },
     {
-      "title": "AI Debt Insurance Costs Hit Records as Oracle, CoreWeave Default Fears Mount - BigGo Finance",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBZ3pFSlB4UjFqU3RQMWtMY29NdzUtSnNqRjlSY3lsVFR4Y1BMQXROeGdiaUwtOFdDYnBIQll6dnhYU3IwVFZJcXNJU0luOGtPeWRCZVB5ckI3TmQ1ZFJRbXRJd3B0bG92NWRrd25HLTNrUUtVMEE?oc=5",
-      "published": "2026-11-25",
-      "ts": "2026-11-25T21:57:11+00:00",
-      "queries": [
-        "Oracle CoreWeave data center debt"
-      ]
-    },
-    {
       "title": "JPMorgan Sees $450 Billion AI Debt Blitz in 2027 Before Plateau - Yahoo Finance",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzNCbkFpMFJEcFBsZDVRcE5JWWRkTGpXUVBDamNEb0xmWVhlNHZOQ0xxaXdjdkhUMmtsajZOalV3TFMxU2dxeUs4cXFEbE81dGZVUHVpcVVaUm9vU3Z5SWUyUnFWR1ZaUDFyamtZMmlJUWotdkFIQW1xQXQ4YTlwVWtUcUZ1VXl1SUJSS3ZOSVNiRmhIaDkw?oc=5",
+      "published": "2026-11-25",
+      "ts": "2026-11-25T08:00:00+00:00",
+      "queries": [
+        "AI data center bond issuance"
+      ]
+    },
+    {
+      "title": "JPMorgan Sees $450 Billion AI Debt Blitz in 2027 Before Plateau - Bloomberg",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFNmdGpuQmFlbFIxS3RqWTd1V1lNcm9wQXRiNjdqdG1VUmZma3h1RzBqY1BBNHo1LVFMbHZVQ3ZjRnNJOG9oNDlxWXFjSDBJUmNDY21WZEVIV2ZPRDlaNVZzVnQ3elNmYnczZDdzR3htdjRjMVZuLVJYNDRtemNTOWRsU3VIU2RtRE5Ldk1nMGVVblRTMWFmWE1SYjJzM3RvMkt1aTlLVjQ1WFMxZlJhWTI2UQ?oc=5",
       "published": "2026-11-25",
       "ts": "2026-11-25T08:00:00+00:00",
       "queries": [
