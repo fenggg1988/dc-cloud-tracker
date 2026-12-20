@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 06:48 UTC",
+  "updated_at": "2026-12-20 07:38 UTC",
   "count": 120,
   "items": [
     {
@@ -118,16 +118,6 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JWk1JbWY2am5JS2ppZUZPUTVhTHRyM1IycUYtUW9tcWd6c1pOTjNna0FYY0drV2ZLUk1DT1ZXTDNmOEVMMGxYWUNzd1A2UlhJc1FGcm1OblNrd2RDQVlueE1yQ3E0LTFFUjJ5ZG9vREVrWGVnRUE?oc=5",
       "published": "2026-12-18",
       "ts": "2026-12-18T02:05:00+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
-      "title": "Khazna Data Centers Secures $1.3 Billion for UAE Expansion - CEO Insights Asia",
-      "source": "CEO Insights Asia",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWk1aQVNUT0NYeGVTQ01PMFdYcmhncWlpSjhxcjZjS3hIWWtBd0dLZlREN24wVV9UeDlGT2RvUzBxRHktQWZHSTNHVm1UUkZ4TktNdm9aREpkak1ld1V0T3VuSzNZV0RMazRROVlUWjJrVlRxT05hMGhoYkRBSG9PekFzZ2F6N2VKZDdDVHU0TFdTc3JUVkVhaFp1TGZxc2NwNl8yTVEwMlV5QlNlZmc?oc=5",
-      "published": "2026-12-18",
-      "ts": "2026-12-18T00:13:07+00:00",
       "queries": [
         "data center financing billion"
       ]
@@ -776,8 +766,8 @@
       ]
     },
     {
-      "title": "Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf - Bloomberg",
-      "source": "Bloomberg",
+      "title": "Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf - Bloomberg.com",
+      "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHRMdkFBM2VXTUlpb2ZaTlpGMi1ZS2pWWkdybHc0cUkwRnMtcDhJOVRBaEVhRzVSWmZ3SjBaWHRTSWkwQ24wWFFCZUcxR2pGVFM3bXhKc1lKRGQ3TTRxdDI4VWJveGRHVnEwUGg2SEJpRHRBZWxHcmdULUNTd201OTdzNXBaanNZNU4zZ0xfNlNwODFZRGd0b3MxM2FYbkdzY18tVzZTeHl6MHB3WDhzWkxEOWM?oc=5",
       "published": "2026-12-07",
       "ts": "2026-12-07T08:00:00+00:00",
@@ -1207,6 +1197,17 @@
       "ts": "2026-11-25T08:00:00+00:00",
       "queries": [
         "AI data center bond issuance"
+      ]
+    },
+    {
+      "title": "Breakingviews - COMMENTARY: Banks are the canary in the data-centre debt mine - Reuters",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDZtcVY4bDNUbC1RUTNRdFN0R2FnUTJIR1lSQlF3TmhJOS0xYnBFVy1mSUpiUTdJMVRxTEpoTWtTM1lSa1A3UjBBcGl0U2ZHOHZ1ckR4ODkwUmpMclgzbXktM0pKMVZMbnp3NU9KQl9mN3lqWlpYZlAxVV8wanQ1X1BxZzJNNGJKbHRhWmJmaTM1ZVltUERyUFh0YmJtUnZk?oc=5",
+      "published": "2026-11-25",
+      "ts": "2026-11-25T08:00:00+00:00",
+      "queries": [
+        "AI data center bond issuance",
+        "data center financing billion"
       ]
     }
   ]
