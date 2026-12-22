@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 07:12 UTC",
+  "updated_at": "2026-12-22 07:15 UTC",
   "count": 120,
   "items": [
     {
@@ -425,16 +425,6 @@
       "ts": "2026-12-16T15:19:24+00:00",
       "queries": [
         "hyperscaler capex data center"
-      ]
-    },
-    {
-      "title": "Amazon and Meta get 'buy now, pay later' deals on Nvidia's AI chips, but one gets four times as long to p - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQc041cnI0V2oycU5rcVk4MWtPX2oxb2E5cTBHamk4TXBURjlnRk1mTzNkQkRFUnd0Q3ZNUUxzZzM2RTFnOWl4NHhiWUdwb0VkczNxd2g3NzJqWjdYTzN3a2ptX0gxZ2VPY3Y0ak5BRXo5TUtQZ1hKQXdFYVQxckpXVndHQmJkR0pJYmZMNThhanRlVmRYNVZpYi1tMVpPVEMydnhsYVpZQ2JVVFdKWUJzUDdIWFJPc3NpM0RIRktxUG5uYnQ1UlFqTkM3MlUxYVNpUnJhOFFOY3pndDJCeU5pbDV5R1lfSjZyWjFQTS1pYU1kaVlZV29DUk54c1RMTlVkcGhJR2c4dWkwQ3k2Nm1sTGlUTDBDR2tQRkF30gGgAkFVX3lxTE42d0U5WmJtbDJSTGhxRXNHSUM0TmQ2VDhMbnoyOXZNVEtKb0RsamxyNW5fcWNBTThFSlQwbl9iOUZGY25BVVdtenFkV3RYQ3hDaHNIeWFzZUVDdjQ4OVdwWmlfQnlvczUtZFh3cTJOeFhkcVNjbWJhTFMyNEZ5MG41ajMtcml1SFpVV3htRUwyYmpmYVBXeFRGQTR6dGgxc21kMzhEUzNmSmJRWV9mRmh5eGxFbmpjN25WV2JSdURla0VXY0pSVkY5Q1FGeFF0WEZhbjdyUGxmZUs1M1dGQ1FTLWd0QkJzLWNLZWgzeFBLZ0Zkem1CSGs4TU5VaG84Y3ZBdmFFMkt5dzhGNnRyQU1vYk80cWdwTW9QU2tZUE1rdA?oc=5",
-      "published": "2026-12-16",
-      "ts": "2026-12-16T12:32:00+00:00",
-      "queries": [
-        "GPU purchase Microsoft Amazon Meta Google Oracle"
       ]
     },
     {
@@ -1208,6 +1198,16 @@
       "title": "25 AI Data Centers Deep Dive: Uncovering a Truth Far More Terrifying Than Debt Default – How Much Longer Can Oracle and CRWV Sustain? - 36Kr",
       "source": "36Kr",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xQWNIMXNxRHdydU5JYlE4LXFuNF9QMkJJVGtpMFNqbU4yUU82SWhSdGRjNk9lb0RNOEJHTFZoNnZadjRqYXp5Q2NNdTc0bzd4R3ZZ?oc=5",
+      "published": "2026-11-30",
+      "ts": "2026-11-30T08:00:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
+      "title": "Wall Street's AI Borrowing Binge Looks Like the Telecom Boom. Here's How That One Ended. - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZllNWXhuWXdYRWtxeGdXWVBrLTZDOGtKeXFYOVF6SmlYOF9ESmpHUVpuZTRDOEpNWUFjNG5QMmxrUVY2U0pid0RPVFZwX0R4X0gwVWh2TXhUTGlkeHlvbF9qNFBPcmdKTm1SX2dhX2Y3TTE5SlI1ZldqS1EtOGpRUjI4Z3NNZTczaTBJa3d1UFM4bUlFNXJ3RERrX1dBM2pvckRhUXpDM3p3b2hacUtKaUw5ajA5RmlsU2w1cWhwQWxETG8xcG93?oc=5",
       "published": "2026-11-30",
       "ts": "2026-11-30T08:00:00+00:00",
       "queries": [
