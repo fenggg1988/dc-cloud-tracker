@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 07:41 UTC",
+  "updated_at": "2026-12-22 08:25 UTC",
   "count": 120,
   "items": [
     {
@@ -408,16 +408,6 @@
       ]
     },
     {
-      "title": "Is IREN (IREN) Undervalued After Fresh Coverage Put Funding Risks Back In Focus? - Simply Wall St",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3dpVjlTaHJ1SldjdTVFanhWSkhNa254bi1PUUsweXZXd1ljZlpRV1F0cjhJM0RGX3BBci1TWmY0REpocDZfYW1CeHFZZkRDUmNjWmRjQnRqZmtScUszSmowc2Q2dDRPRlEzOVRYQ3pfTEppUFVWcUtJc3F1VkcydEwwbmNSalhYa2pkSldMdE1qTFduY1VhOU0xckNTMzlBazhPekpMVk10MVc3TzdJVEdxbmk4cmtXMVV0U0tvOGHSAcYBQVVfeXFMTXFPYVlOSU16NkpMdFpGck9VUVNTOG4xamp0WHRRVHZmSkoxRFNCT1RITVlVUkRpTlVUc3dDazJSei1vaHVKQ2l1ZXh1Z1dNUnJpRnVKbFh1OWhzWDh6SkNUOXpBT3Y5LWY5M1IycTFYZHlWcnMwRkNiTGZnQkVQQzIwRlUwMXU2dFdKMkVZcjluRGFIZm0tR2J0aE85YlFyakRMUkdtWjYzTXItVzlDbkI0TkJYa2ZmeDBqZndSMDNLNkxDMTZR?oc=5",
-      "published": "2026-12-16",
-      "ts": "2026-12-16T17:11:20+00:00",
-      "queries": [
-        "AI infrastructure funding gap"
-      ]
-    },
-    {
       "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
       "source": "Morningstar",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkhZOURIZUNUb1I0eHF5MHM0SDdNVW1UeVhJR240bTlObzYzWHZOLU9lclJISWoySWpKNGxDYVNZeGRuOGpadWdBTktDLVFRNU5EQ3pPU0RuTEFWcExDemZreXZSeDhCNjZqVkJUOHZGc2xQVmlXdlFHa0FjbUQwR1FVTVlLbzhXQlVvVUpFQWZ4dEp0X3JUcHV2bEpsbVlURExqRGlydTdNOHdIc0s4?oc=5",
@@ -468,16 +458,6 @@
       ]
     },
     {
-      "title": "Data center bond fees reach $378 million; Wall Street cheers - 재경일보",
-      "source": "재경일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OZ1ZGXzZ5SEthVG94X3ltQzVaSGg2UUdIczJkUHRtNkh0dlNsdldhVEFNQ1FadEg0aWtqYllOTUJhaWNQR01MOW9ZeGZISHA4QTkyRHhMX0lBYktCR0RUNVRR?oc=5",
-      "published": "2026-12-16",
-      "ts": "2026-12-16T01:40:06+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
       "title": "Applied Digital CEO Wes Cummins on the Next Gigawatt - Data Center Frontier",
       "source": "Data Center Frontier",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXZPY1FfNEZSXy1ZcFc0TDk0aHlEM0s3N3pKN0FIUDV6RVlobk1GdFU2LVl6dXhvaGFLVGFGOG80RmQtcmRmRUtXaHpZV1JkWEJhVWViUTdnVUxpeDdXVTM0MTlwenhSbm1jVVYzaF9sQ1F6R2UxcmNfandzdkE1UkF0a1RuVkQ0aDFHSC1rQTBJbVN3THRVenpzclVfa1ljajhRWlowaTk1UGdYdkNFYTBHRXRha096ZVVWc1d3?oc=5",
@@ -514,6 +494,7 @@
       "published": "2026-12-15",
       "ts": "2026-12-15T08:00:00+00:00",
       "queries": [
+        "AI data center bond issuance",
         "Oracle CoreWeave data center debt"
       ]
     },
@@ -769,6 +750,16 @@
       ]
     },
     {
+      "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdldlNTNxOWV2MEZJanBmNnJ6el91cE5Cc0pIS2xRTjJxMEhpRmhocmRCd0JPSDVNRl9WekptTnFqQVI5cGxfZXd1UExwWUJEODJSSWJPWl8zY0RnVHM3UEZidVh0Tm1QN2lmcVNJcFF4bWJJS1FQXzZyRUhFclItVmphaGgtYXhNc1lKWWtuaTJHUUJtX1F3ZFZKaTBKZmJodkVuYk1tbkE4TnNRdVFEcThuTVNyZE5JOWxsaW1ibUNxbkZSc0F0dTRsQ2xDVm5PTEE?oc=5",
+      "published": "2026-12-10",
+      "ts": "2026-12-10T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
+      ]
+    },
+    {
       "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites - TechCrunch",
       "source": "TechCrunch",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE1pZ21zTXpmQWtFMlR5U0pYVzVmb0oya3g0OHgzOTNyNzM3R1I3UmoxbmpNSHM3UjNuaGRfMnpnTldfSkprWDRXYm14d1J4ZFpSRkl5Q25HdV9UTllMSVE2RXJXTkk4eTVBMGlyeGxlZjZjaVF3d1BES1A4eXIxRlBXYXFjeFpQc0pjdGZKUDd0aUhUVnFZR1MtMXlOeVZJ?oc=5",
@@ -833,6 +824,16 @@
       "title": "Development of Mason County data center project paused to address financing - WCHS",
       "source": "WCHS",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWVuRU5TckRYSGxjUnJyaWVJdHBJOWdaRHFiX3VFY0MxcEVnUVRXUHBEU0VUUzdta0tWQUx0RjBEN1lIRmhFNlJZQ1hiU2M4cklOcTZhNUxNZ0pXUldOS0NETXNER3hPQ056cU9rZWxWS1ByWUpkQzI5TDh6dEJiY0tHNVpMTTV1d2NDWTJJVzJEbWhlNGFFR1NLb2xNeDdteWRETUZNTmpZU0NaVWNwTU1JVQ?oc=5",
+      "published": "2026-12-09",
+      "ts": "2026-12-09T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
+      ]
+    },
+    {
+      "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower - CoinDesk",
+      "source": "CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPckFlVDV1UHg1bndsZmxrMTlJdk5NVU56MGNMS0FaOTA3c090WUppR194MkJGRWU3S1dHWnlCQUlmdXhaNDAtdUtZdU9lX3pqQml1TDhUUVRiTXJNc1hfN0hkSzMyS2ltOFgzcGlDTkN2RnpBaTFqVnN4eE1HLUhMVEd2Q3lZdVN4c3poa3pOeHJneVozVi1wQUF0TW1qaEZtczJVcUFWVkpOal95b0NSWmQwNjBsSjlyTWdtYjEwQWNMUDVJaWVleUJXVk5mUW8yWEZ5Sk5Oc0Y?oc=5",
       "published": "2026-12-09",
       "ts": "2026-12-09T08:00:00+00:00",
       "queries": [
@@ -1022,16 +1023,6 @@
       ]
     },
     {
-      "title": "J.P. Morgan says AI hyperscalers have $1.1 trillion funding gap - Blockspace Media",
-      "source": "Blockspace Media",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OX1U1SHFBLUJwNmxfUC1uMS1LZmdqc2tNWFhfM3Qwa0paNlFjblBGX2NUN1hPc3FtOUlSSzJBWWx3elZ1QVRkUnI5ZHBxU3FLN09aU0tzdU9ublJIQlhGMzFlZTFTb2t2QzNZZzZLanBXcC1CbGFj?oc=5",
-      "published": "2026-12-03",
-      "ts": "2026-12-03T08:00:00+00:00",
-      "queries": [
-        "AI infrastructure funding gap"
-      ]
-    },
-    {
       "title": "APAC digital infrastructure leaders examine capital and AI investment constraints - ET Datacenters",
       "source": "ET Datacenters",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTFAzVnc0ek85dE9BR2ZrdEVMUVAya2prVENaRUI1UTBtN2ppUTA3ajZ6SjZINVktZTJzWl8xb3pIVDBiTkExc1c4YXBlbVBBb2hWUHFfN2FIUTNDOV9jTURFNHprWllQQXZ6alFPVTczNkoza1JHRGFXdl9BdmtZRVl5N19MbDk4ck5DSGI1UWZYRmJ6WTFfT285X1p4QUpzdVJnXzNfQll0VDQ2ZWNDX3k1WW5VUTZQYzIwZ3JCb094UVFLd2J4Z0hpX2g1NGlZa2hYYlVxeGZoOFhMMVlfZjh1OFhCUDRrRlBLR3NVMDlDVkFtLWxacW5PYzVUV1XSAYQCQVVfeXFMT3dqaW00ZmJtV3QxeTdlUERWR1praWJUczF3QzFUUGlyNHF2LWFYYXRZbXA1bXFYSzYtWkpVQUJVSHU0UWc5N3ZhWjBSMmxFMy02ZEFINHMzWVFBT0F2YnRWS2FyUG11SjFXb3VnVk02aHptV1Rhdm5qWnJPNFFINHNvcDVuNDJHUGlPYzJ1dDZYMEVnbHk5dEEwT2M1SGxreXJLdVowVkFmaG1TQm1sNEJJNjFVM0IwSmRyN3VjTGZYRUl1d0pXcms2QXRyT21fNDgzcEgtbVBjMW40ZDB5eHNSUzVyeE4xdVplU0l4dWtNVEhhb0pTX1NxMWdSbDRyc0thc1U?oc=5",
@@ -1039,6 +1030,26 @@
       "ts": "2026-12-02T12:34:05+00:00",
       "queries": [
         "AI infrastructure funding gap"
+      ]
+    },
+    {
+      "title": "Hyperscalers Spend 38%-53% of Revenue on Capex as Investors Weigh the Payoff - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wRjUtN0lvVU9ObEh3VExpZV9kVnJPN2VqdS1JU0hOWjVZeWZiSFVBb21teHhRZGVISlItN2xuYng4ZE1yR3FoWGxONzdnT2JFZk90dTZLay04b1NOT1h4S2thTnZHUmI3Z2JXclRJZUduOUdmNkE?oc=5",
+      "published": "2026-12-02",
+      "ts": "2026-12-02T08:00:00+00:00",
+      "queries": [
+        "hyperscaler capex data center"
+      ]
+    },
+    {
+      "title": "AI debt selloff hits data center bonds hardest - New Orleans CityBusiness",
+      "source": "New Orleans CityBusiness",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjZtX1VoSHo2a2hzSmxYOGdzUmNsOHV3ZHlGcHRkSzV5Y3BXdEhVUVN3SlZTYUlwb3piWl9oMUs3Mnk0NndJcTNhWm5wZmR0T0VZWjE5ZW1tNXZ1bC1BR2NvdFk3dHQyWUdVeUU1NkdNMi1iNzR3S1o5bUNuMEpPaGFUMW94ZGZPMlNLMkhB?oc=5",
+      "published": "2026-12-02",
+      "ts": "2026-12-02T08:00:00+00:00",
+      "queries": [
+        "AI data center bond issuance"
       ]
     },
     {
@@ -1102,16 +1113,6 @@
         "AI data center bond issuance",
         "data center financing billion",
         "Oracle CoreWeave data center debt"
-      ]
-    },
-    {
-      "title": "Analysis-AI debt selloff exposes growing divide in financing its growth - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd09DSUVfR21ubDVDcXpaSUViS0hxQWc0VEc4VkF0OGpaTTFfVXFYeXhJSkw3RjY1YVJLTWhHSlNOcHpXTnZKT1E5aXpBQ29tV241TVRIOG5xbkpyUkVTM0N6cF9KSm1SSnFuNWplRkFfdlVmQzRjckl6NU1NTnFoenZLb3NMS2JWT0lmTkdaZGhaOGs2c0tCODFkc18?oc=5",
-      "published": "2026-12-01",
-      "ts": "2026-12-01T08:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
       ]
     },
     {
