@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 06:47 UTC",
+  "updated_at": "2026-12-23 06:56 UTC",
   "count": 120,
   "items": [
     {
@@ -658,16 +658,6 @@
       ]
     },
     {
-      "title": "Applied Digital CEO Wes Cummins on the Next Gigawatt - Data Center Frontier",
-      "source": "Data Center Frontier",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXZPY1FfNEZSXy1ZcFc0TDk0aHlEM0s3N3pKN0FIUDV6RVlobk1GdFU2LVl6dXhvaGFLVGFGOG80RmQtcmRmRUtXaHpZV1JkWEJhVWViUTdnVUxpeDdXVTM0MTlwenhSbm1jVVYzaF9sQ1F6R2UxcmNfandzdkE1UkF0a1RuVkQ0aDFHSC1rQTBJbVN3THRVenpzclVfa1ljajhRWlowaTk1UGdYdkNFYTBHRXRha096ZVVWc1d3?oc=5",
-      "published": "2026-12-15",
-      "ts": "2026-12-15T20:35:28+00:00",
-      "queries": [
-        "data center construction gigawatt"
-      ]
-    },
-    {
       "title": "Cost of insuring Big Tech debt dips after Oracle earnings. CoreWeave is an exception. - Oninvest",
       "source": "Oninvest",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM041QzBpNHA4X1NHOWNPWFRST28xRTJ2YXFTMVliVk5Gc1Q3YlVuOGk0QTB2aHhVcDhnblBLemMtSUNDYURPSVNLQlhnc1AzVUZFb0dCZUlod3lSTkdhMVF5YjZVWkcydUVLdXI4WHUxMGRSaDBiQndqSjZJZE1mMmVKcHBNY2NKVlJmSmkzdmg0UDRrOGFCRlFRMm51TzV3aEVHNHBrTTVQSlZwR2toLUgxakRIZw?oc=5",
@@ -848,6 +838,16 @@
       ]
     },
     {
+      "title": "CoreWeave (CRWV) And The $45 Billion Data Center Pause Shaking AI Funding - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSm0xazg5TjN1Y3R2OVVPRUpwREYyS2NsR042R2tJRUJwQ0QxSlhoYnk1R3ppRDNLeC1tT3BqVnQzTnM4SUNNc21qUFlJX3A1STNuamxQUUFUalhsTEFCVW1GaEcxd1JiRGo0TTZmTlpnNUVjTzlPZXZYb1JCS1d2OW1SeVFFNERDZnhZNWFHN1VJLUJkQ2hJNWlB?oc=5",
+      "published": "2026-12-11",
+      "ts": "2026-12-11T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
+      ]
+    },
+    {
       "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Reuters",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5",
@@ -1020,6 +1020,16 @@
       ]
     },
     {
+      "title": "Team8 raises $365 million as AI widens the gap between adoption and security - CTech",
+      "source": "CTech",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10eGJpRlhhOWJiRU95UzZMcGVaTlJYNDVVVDRBVzFmSmM4Wm91WGpBNUhnSlJuSi1Pb2t3MU1oM00zOE9CRTFLLV9iOWNucGFYdXFrMDg5RXJvTGhBcWlYeDIwVTMzOVdm?oc=5",
+      "published": "2026-12-08",
+      "ts": "2026-12-08T07:41:00+00:00",
+      "queries": [
+        "AI infrastructure funding gap"
+      ]
+    },
+    {
       "title": "TeraWulf and Applied Digital bring $6.7 billion of AI data center junk bonds to market - Startup Fortune",
       "source": "Startup Fortune",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcE1VVmdBQUdzTmNreldKWDUzTVl3RUI2TURUMklybjI1Y1ZtbmV1TkNSR09jZGpRakJzWTBSOTRkQkR5MU9td2RoRTBqY0ZfNGhHbEhrSW1yOHpsNEpURW1rQW1SNkd0NHRjeV8yaG9sWGNqVDVzeUk4d3hwQnZPeWN4VWRyQ3Y4b1pwTG1ramwyNWhPTHFTYmthWFNIcFhRTk5lSzNDUGEyZXJ2ZUw4V0R3?oc=5",
@@ -1168,16 +1178,6 @@
       "ts": "2026-12-03T08:00:00+00:00",
       "queries": [
         "Oracle CoreWeave data center debt"
-      ]
-    },
-    {
-      "title": "J.P. Morgan says AI hyperscalers have $1.1 trillion funding gap - Blockspace Media",
-      "source": "Blockspace Media",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OX1U1SHFBLUJwNmxfUC1uMS1LZmdqc2tNWFhfM3Qwa0paNlFjblBGX2NUN1hPc3FtOUlSSzJBWWx3elZ1QVRkUnI5ZHBxU3FLN09aU0tzdU9ublJIQlhGMzFlZTFTb2t2QzNZZzZLanBXcC1CbGFj?oc=5",
-      "published": "2026-12-03",
-      "ts": "2026-12-03T08:00:00+00:00",
-      "queries": [
-        "AI infrastructure funding gap"
       ]
     },
     {
