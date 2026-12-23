@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 06:56 UTC",
+  "updated_at": "2026-12-23 07:28 UTC",
   "count": 120,
   "items": [
     {
@@ -15,7 +15,7 @@
     {
       "title": "U.S. MATCH Act Clears Congress, Jolting Korea's HBM Equipment Makers - Seoul Economic Daily",
       "source": "Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSnRuOHQxcEwxRm1rMnB5ZEItbUZhZGJnZTNNOUR3Qk9wNGlnYjF0ZVRrR3l1Nk56VHhXY18xNE5QM0pkQWNFM09ULWUtVGhYM1o4WW5tS1dMaFJxS3pzcHNKUGt2WldRc0xXR3M2bTZSQlY2V0xCX2JfdlFkYXVzOGgwWGNxc09wRUNINlVSOC1DTUpRb3hFdlVXVldjdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2p4RTI1SzZwVXY4WEh5TVhwcnBQbG1nZG84WXFkNENsWV96azAxR0hfb0V3U3ZpdGRqNzk3R25IVU5xRGJVbGQ3OGlTNVIzc3NGWE9CYk82bE9DSDhZaHBFaG5ubzhoLWRfMXJMVjNEVWxOaWxUSEQ2elJITVJCLTdHVmFWa0tucDcyc2N4UmlIWXBTOEI4SVFsNWdhNlM0?oc=5",
       "published": "2026-12-23",
       "ts": "2026-12-23T04:10:51+00:00",
       "queries": [
@@ -50,6 +50,7 @@
       "published": "2026-12-23",
       "ts": "2026-12-23T03:00:44+00:00",
       "queries": [
+        "AI data center bond issuance",
         "data center financing billion"
       ]
     },
@@ -990,16 +991,6 @@
       ]
     },
     {
-      "title": "Nvidia, Oracle, CoreWeave Bonds Slump Below Par on AI Spending Fears - JournalArta",
-      "source": "JournalArta",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa3BZRTJncExOWS1fVGpCMnh3OG8wTTJ6ZmVzSUVyT2Zhd2FhNXhvd1ppZDNZYzh1UWtydEZweVZpTF9NZy1rMWJfOE5LcjUwSU1YZldzdXJSNERxblg2d09lZTU1SnBIcHVXSWV4eTRlMXNIcG1GSjIzQXlPTUpKekVpVXBDQzlELUZ2cEc3MjRlWmdkUkxWSy1TZzBJRVEzVE96MTlSeWx6UQ?oc=5",
-      "published": "2026-12-08",
-      "ts": "2026-12-08T11:15:15+00:00",
-      "queries": [
-        "Oracle CoreWeave data center debt"
-      ]
-    },
-    {
       "title": "Applied Digital Announces Pricing of $1.49 Billion of Senior Secured Notes to Fund a data center at Delta Forge 1 - Applied Digital Corporation (APLD)",
       "source": "Applied Digital Corporation (APLD)",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQTV1NE5lRnplalp5WGVEUU9pS3QyZWNDczV4UkRFM3BfV3VfdjJ0UHEtRHFGOGx0VUt3b0cyYTBiY1JXQXQ0b3NpT0w0cm5YZGhGeXNsbFhxMEdZQjBGX1pqZzZwUHJsMU9aZDVkTGU2OTZxYUFDVGNZOFdWZUNLUU5JcXVweno5ZlNkdXFVUnNZMHNIa0o1SndZcEQ1ZFVoUUhnWGtxRExxdmZQVHJSU0MzR2R0ei1xaU51WQ?oc=5",
@@ -1017,16 +1008,6 @@
       "ts": "2026-12-08T08:00:00+00:00",
       "queries": [
         "data center construction gigawatt"
-      ]
-    },
-    {
-      "title": "Team8 raises $365 million as AI widens the gap between adoption and security - CTech",
-      "source": "CTech",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10eGJpRlhhOWJiRU95UzZMcGVaTlJYNDVVVDRBVzFmSmM4Wm91WGpBNUhnSlJuSi1Pb2t3MU1oM00zOE9CRTFLLV9iOWNucGFYdXFrMDg5RXJvTGhBcWlYeDIwVTMzOVdm?oc=5",
-      "published": "2026-12-08",
-      "ts": "2026-12-08T07:41:00+00:00",
-      "queries": [
-        "AI infrastructure funding gap"
       ]
     },
     {
@@ -1181,6 +1162,16 @@
       ]
     },
     {
+      "title": "J.P. Morgan says AI hyperscalers have $1.1 trillion funding gap - Blockspace Media",
+      "source": "Blockspace Media",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OX1U1SHFBLUJwNmxfUC1uMS1LZmdqc2tNWFhfM3Qwa0paNlFjblBGX2NUN1hPc3FtOUlSSzJBWWx3elZ1QVRkUnI5ZHBxU3FLN09aU0tzdU9ublJIQlhGMzFlZTFTb2t2QzNZZzZLanBXcC1CbGFj?oc=5",
+      "published": "2026-12-03",
+      "ts": "2026-12-03T08:00:00+00:00",
+      "queries": [
+        "AI infrastructure funding gap"
+      ]
+    },
+    {
       "title": "APAC digital infrastructure leaders examine capital and AI investment constraints - ET Datacenters",
       "source": "ET Datacenters",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTFAzVnc0ek85dE9BR2ZrdEVMUVAya2prVENaRUI1UTBtN2ppUTA3ajZ6SjZINVktZTJzWl8xb3pIVDBiTkExc1c4YXBlbVBBb2hWUHFfN2FIUTNDOV9jTURFNHprWllQQXZ6alFPVTczNkoza1JHRGFXdl9BdmtZRVl5N19MbDk4ck5DSGI1UWZYRmJ6WTFfT285X1p4QUpzdVJnXzNfQll0VDQ2ZWNDX3k1WW5VUTZQYzIwZ3JCb094UVFLd2J4Z0hpX2g1NGlZa2hYYlVxeGZoOFhMMVlfZjh1OFhCUDRrRlBLR3NVMDlDVkFtLWxacW5PYzVUV1XSAYQCQVVfeXFMT3dqaW00ZmJtV3QxeTdlUERWR1praWJUczF3QzFUUGlyNHF2LWFYYXRZbXA1bXFYSzYtWkpVQUJVSHU0UWc5N3ZhWjBSMmxFMy02ZEFINHMzWVFBT0F2YnRWS2FyUG11SjFXb3VnVk02aHptV1Rhdm5qWnJPNFFINHNvcDVuNDJHUGlPYzJ1dDZYMEVnbHk5dEEwT2M1SGxreXJLdVowVkFmaG1TQm1sNEJJNjFVM0IwSmRyN3VjTGZYRUl1d0pXcms2QXRyT21fNDgzcEgtbVBjMW40ZDB5eHNSUzVyeE4xdVplU0l4dWtNVEhhb0pTX1NxMWdSbDRyc0thc1U?oc=5",
@@ -1208,6 +1199,16 @@
       "ts": "2026-12-02T08:00:00+00:00",
       "queries": [
         "AI data center bond issuance"
+      ]
+    },
+    {
+      "title": "KKR-Backed Data Center Firm’s $2.4 Billion Loan Sale Faces Delay - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3lWUWMtSDBKQ3llRVRrMVNnSmpYYlFSck5YR0JjdnphdHdXanY1TGFZM19USTlFekYyTEJXZ1VGcl92NkJSeGN1eER0R01hVVk1RlpJQzBJTmhfNWR0NnpIQkQ4WG5aOWF5dHZSRGYweXpuaGMzZE0xNmZxeW1aQ1ZYQ2J0UzVVZ3BZV3p4STQzdGZjUENiSnktQ3ZreUhQMnB2V0YzRjFpUG9EdHpYNE1zWno?oc=5",
+      "published": "2026-12-02",
+      "ts": "2026-12-02T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
       ]
     }
   ]
