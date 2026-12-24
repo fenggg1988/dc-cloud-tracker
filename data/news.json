@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 06:56 UTC",
+  "updated_at": "2026-12-24 06:58 UTC",
   "count": 120,
   "items": [
     {
@@ -665,16 +665,6 @@
       ]
     },
     {
-      "title": "Oracle completes OpenAI's Abilene Stargate campus in Texas ahead of schedule - Data Center Dynamics",
-      "source": "Data Center Dynamics",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRWItMlNxYnJMWTloNUVVTHlEQjU5cHBaU0JlYXEtWldiRUZ0d1d5LXZvSzQxeHdTQi1NUk5mdkxOdDhXWTFpUjhlRUxmdjVnbEYxUXRVOWI0QlhBTmtLV3VDNGVZNEtXZzhUdFU2VDRqdVV0bmVjY1Y2OEtOMjlIU2pBUjVTOXpiZm5VS2YxbWNmUkZ2c1dLMTlVSTVkZnhlT2FkSWw2S2xYRFRvS3hESDh6U3YweTRMVXZv?oc=5",
-      "published": "2026-12-15",
-      "ts": "2026-12-15T08:00:00+00:00",
-      "queries": [
-        "Stargate OpenAI data center progress"
-      ]
-    },
-    {
       "title": "News | CoreWeave gains $4.3 billion in new financing as challenges facing data centers mount - CoStar",
       "source": "CoStar",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFVTUWVnaGljYTFyYjFGN0plN2VqQVJ4ajl6V3pZc1hZSjFhSUdyYkk5WU5lTkstckpNSnpvTWhlQUFrSG9jbFVnMkNfbVR5bGx4QzdNd1FtZ09Ca1V6WjgyOHlMdDZLNWktSmFzLW9QWEZIOHRIMjllSzNrWnE1MjEyajQ4TnpYUDVIV2IzX3pTNzBOdU5leXBFUzRZaTJzeFZ4aHJYdTQxTVVhOHVFTFROSHVaUW02dXRJaGJ3b0Y?oc=5",
@@ -776,6 +766,26 @@
       ]
     },
     {
+      "title": "Blackstone-Backed Rowan Plans $1.25 Billion ABS for Data Center - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFRTaC1jWGRQZTRhZFplMG5Sc0ZZYlE3dTJLWkNZdnVJdl92M01xT0ZMb1E0V3dhYmRxREo2RHl2R1J6c0RRbkJaS2ZwM2RkWXB0bUxlMXlNMmdFel9yVmxhOEYtbmpFcE5zSEoxbEVtM0YzRmw1dkVXXzJvdVltSGN3aVNYRHVRT1dFZUtVUkNPb2NOWVJEV0YyNjY4WDBKcTZUb0xXMjRaSkJRSlJmYW5Ecw?oc=5",
+      "published": "2026-12-11",
+      "ts": "2026-12-11T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
+      ]
+    },
+    {
+      "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues - Nasdaq",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0FkV3htTjBGS3ViSjBIN0lpVzFoMUJFLTYzdjEzYWxBV1dfaFR5a0VZRUxKalMtNkpOZkxEOVpWVVlGN2tzUGlQd3k4aHYwdFdrcE5rdjRfX0VJX293SkludjBRTkxiLWloMjdfTzUzVmFFY3RDOWx4b0JWSjdwY2s3TklTQWcwRUlXY3p4Yk9jR1BIcFVGZnJoeU5FbzJYYmxEamsyZW9wQXJ3WWJiTGp3?oc=5",
+      "published": "2026-12-11",
+      "ts": "2026-12-11T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
+      ]
+    },
+    {
       "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing - CNBC",
       "source": "CNBC",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uTWNaSU1TYWZnOExsSWd6RjZBU1FhZzFwQ2Y0ZF82T1hVVlp0VnYzVUxWM0xhUkNlblVOaGxEbEdKWnRiZXpTOFgzbUNfQ280UDA2SXdLbzdYOGNVR1RKN0ZGNEdwaTNFR0RfTGljR1k5VXk1V3BTYzhuY9IBgAFBVV95cUxOVHlkX09IcHpZZ1Bhc0l5N3FSMnVpQTVSNjRIb3BHXzJCQU9DRFJHZDFXdmE2c1pNRU1QNnlGbGVPcUh0N1pub1NaLU5hbTNENlY2a3FWZVpyVld5cXE5N09yMVBMV2RKY1A2MmsyM0RsMXl1cG4xXzcxWkhucnZLTw?oc=5",
@@ -789,16 +799,6 @@
       "title": "Applied Digital (APLD) Lands $1 Billion AI Data Center Lease - Yahoo Finance",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakphR2JGZjZqbDFMY3pNa05TVUJMU3pPWW9Dd2FvRFlQbHFwaTlpcWFfOGpvWlNzXzF3VlQxcS1mNENGVm1IVlZlTkFaNUZhcmdYc082TkR1MTlJLTZvU0lJMHJkVHJ6U0UyRVJ3Vmdmbk5sSXlnNzljVG00eTRUZ2gzbTR2T2FyMU9waUFHbjlDdUY1S2VZ?oc=5",
-      "published": "2026-12-11",
-      "ts": "2026-12-11T08:00:00+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
-      "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues - Nasdaq",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0FkV3htTjBGS3ViSjBIN0lpVzFoMUJFLTYzdjEzYWxBV1dfaFR5a0VZRUxKalMtNkpOZkxEOVpWVVlGN2tzUGlQd3k4aHYwdFdrcE5rdjRfX0VJX293SkludjBRTkxiLWloMjdfTzUzVmFFY3RDOWx4b0JWSjdwY2s3TklTQWcwRUlXY3p4Yk9jR1BIcFVGZnJoeU5FbzJYYmxEamsyZW9wQXJ3WWJiTGp3?oc=5",
       "published": "2026-12-11",
       "ts": "2026-12-11T08:00:00+00:00",
       "queries": [
@@ -876,6 +876,16 @@
       ]
     },
     {
+      "title": "Nscale Is Pausing Construction of a Data Center That Anthropic Had Committed $45 Billion to Rent Compute From. Is This the First Major Crack in the AI Trade? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmVFR3dDNElxSms4MG9rb3F0cTBleS1PQjZTT1dZZ2E3UnpSRllRU0hWendtbXpLQ2k1eGZiaUtmdUN6U3BFY1JyOFY5RVNwU3JQZVB4aDZKeWphbmpkQ1VhY3FXQTJNQ3lfblN5VUQ4eUQyZEVHWkpVdktzWks2RE05aTNDZzdJSmFreG13eU01U1MyNVB0QmpVbl8tQm5ySzc1dzR3?oc=5",
+      "published": "2026-12-10",
+      "ts": "2026-12-10T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
+      ]
+    },
+    {
       "title": "How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt - Fortune",
       "source": "Fortune",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXN5VUlKQmoxbjktRGNpczVXMGhaWk0xclpISVcyTXp5WC1yS3hfdldzYV9YYWFtaF9CS0V1Z0ZURnpSUThpRTEtY3lidlpGVzlWWDFELUVydGlVTFh4ZXI1M1htQUpzN25jemVWcV9LTDZZWGhHUy1nS2NnZGZ1T2ln?oc=5",
@@ -884,16 +894,6 @@
       "queries": [
         "data center financing billion",
         "Oracle CoreWeave data center debt"
-      ]
-    },
-    {
-      "title": "Nscale Is Pausing Construction of a Data Center That Anthropic Had Committed $45 Billion to Rent Compute From. Is This the First Major Crack in the AI Trade? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmVFR3dDNElxSms4MG9rb3F0cTBleS1PQjZTT1dZZ2E3UnpSRllRU0hWendtbXpLQ2k1eGZiaUtmdUN6U3BFY1JyOFY5RVNwU3JQZVB4aDZKeWphbmpkQ1VhY3FXQTJNQ3lfblN5VUQ4eUQyZEVHWkpVdktzWks2RE05aTNDZzdJSmFreG13eU01U1MyNVB0QmpVbl8tQm5ySzc1dzR3?oc=5",
-      "published": "2026-12-10",
-      "ts": "2026-12-10T08:00:00+00:00",
-      "queries": [
-        "data center financing billion"
       ]
     },
     {
@@ -910,16 +910,6 @@
       "title": "Nscale Is Pausing Construction of a Data Center That Anthropic Had Committed $45 Billion to Rent Compute From. Is This the First Major Crack in the AI Trade? - The Motley Fool",
       "source": "The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQT1hzdlM1Y3otZmxlbHBJTDZjZzFfU2ZZb2hRaFBTUmprM29TdHMxNnpMNkROaEZreDJXZTVPbzBxV1hfSldNN2VySW15NDRDd3phbVV3NkgtUXhWT29IdXB2Q2hlSXdjZjZDOHN4V2FTT3k3RmQ2WEtzcTdFRjVkWWtpX2V3N2xfRnRyU0hMWDZiT2VvU01vdGtkbWRud2VBVlZDWWo3cTRCTDJabE1yQ1EwZjctLUlGWHJDeFZqOXRXN0Q2VmMyTDVIb0dPZFVrS0NUY3VUOF9PZzhDbHF6SFlLNGpnWkZCcExtSEp4OGJMaW93M0g0NnlWbXROVFFQRmczRHN4aUxMa2YwS2M2WUg3bHNuMEZsYk81ekxBOTlZWGlUcTZF?oc=5",
-      "published": "2026-12-10",
-      "ts": "2026-12-10T08:00:00+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
-      "title": "Nscale's $45 billion data center pause for Anthropic sends Dow plunging over 1,000 points - CEO Economy",
-      "source": "CEO Economy",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOEZHcFBCdzVDdXFIc0JxemVqV3kwQk9BS3JGZVZHM2xINGM4aEcxVE1mbVB4OVBtTVZOQjVCcEZ4akVSdkRnVWpVRmlha0pGQ0xabWhvVmpKSW5nU08zS0U0T0dFQ21BNU1vaGp6SWVzeTFSbEFPSjZuaEljZldLQnZIRmVQdjdTaFpYQmpldm1CUFNpWGdwUS1Wbk4zazg0SkE?oc=5",
       "published": "2026-12-10",
       "ts": "2026-12-10T08:00:00+00:00",
       "queries": [
@@ -958,23 +948,13 @@
       ]
     },
     {
-      "title": "APLD Stock Drops Overnight: Applied Digital Prices $1.49B In Debt To Build Louisiana AI Data Center - TradingView",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRXpBU2hqZmtPNjZudmdYU2tEQUFTbk1kaEVpdmktc0hVS2ZvX1lWLXRaaWJTS09mSTVXQWRVVUhUVVN3UjlFMktoS1JDcUtmdW9pQUszOXFlUXVCamdRWGdkcUNERENIa2o2dUtTZ3VCR2NWMG9VNk44dmVxZVE2bG5JMXFORnA5LTVlSDNWeHpYdXdkM015Y0FxVzdEeGFjcWZoYXlnNV9KVzZINXQ0NURVbDREUWxBbUFHbElHYmhNdVNVWXhRRFFKU3lBenhyTEZaNkFDVlZLdmVvZXdrMWVXbDRsMTlCRjIzMFJFdw?oc=5",
-      "published": "2026-12-09",
-      "ts": "2026-12-09T08:00:00+00:00",
+      "title": "Nvidia, Oracle, CoreWeave Bonds Slump Below Par on AI Spending Fears - JournalArta",
+      "source": "JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa3BZRTJncExOWS1fVGpCMnh3OG8wTTJ6ZmVzSUVyT2Zhd2FhNXhvd1ppZDNZYzh1UWtydEZweVZpTF9NZy1rMWJfOE5LcjUwSU1YZldzdXJSNERxblg2d09lZTU1SnBIcHVXSWV4eTRlMXNIcG1GSjIzQXlPTUpKekVpVXBDQzlELUZ2cEc3MjRlWmdkUkxWSy1TZzBJRVEzVE96MTlSeWx6UQ?oc=5",
+      "published": "2026-12-08",
+      "ts": "2026-12-08T11:15:15+00:00",
       "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
-      "title": "A $450 billion wave of AI bond issuance is gaining momentum! Fitch warns: If GPU financing encounters problems, both equity and bond markets could collapse. - Moomoo",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSnY5aDZVUjZRQkI0UVJlcFBPdThFVEVPRDZHWjA3dzljQy03bkRxU016OS01NTZ0a1YzamRKdGhSaDItSzlkVlVKTURnbm5WRF9faWk2dmlkWkpVZ0tYYmVHU2E3QTgxQ3lhLXZRZTJzaV9xWVlRcVJ5Vkh2RlRRY2dDeFEzanVOOEYySmpxT21aaVdURWFlLQ?oc=5",
-      "published": "2026-12-09",
-      "ts": "2026-12-09T08:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
+        "Oracle CoreWeave data center debt"
       ]
     },
     {
@@ -991,6 +971,16 @@
       "title": "Applied Digital Announces Pricing of $1.49 Billion of Senior Secured Notes to Fund a data center at Delta Forge 1 - Applied Digital Corporation (APLD)",
       "source": "Applied Digital Corporation (APLD)",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQTV1NE5lRnplalp5WGVEUU9pS3QyZWNDczV4UkRFM3BfV3VfdjJ0UHEtRHFGOGx0VUt3b0cyYTBiY1JXQXQ0b3NpT0w0cm5YZGhGeXNsbFhxMEdZQjBGX1pqZzZwUHJsMU9aZDVkTGU2OTZxYUFDVGNZOFdWZUNLUU5JcXVweno5ZlNkdXFVUnNZMHNIa0o1SndZcEQ1ZFVoUUhnWGtxRExxdmZQVHJSU0MzR2R0ei1xaU51WQ?oc=5",
+      "published": "2026-12-08",
+      "ts": "2026-12-08T08:00:00+00:00",
+      "queries": [
+        "AI data center bond issuance"
+      ]
+    },
+    {
+      "title": "Data-center Developers Return to Junk-bond Market After Two-month Drought - Briefs Finance",
+      "source": "Briefs Finance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkp1VUtVeDlPYldDaU05a2lic2k0WTRkMURmOF9FalQxWmdhdUs5cUlia0tVQzFJakREdFJMd3dqN3kxZkFITW1pSGdWUG9PdnlLN0pYZlB5bFQ2RzczRHRDQXZzMnU3Q3N3N0ZLR3ZDM2RsTXJKa0FWaVZ3ZlZ1MmtVUk9ZWFFwWC0zbDVCQzc?oc=5",
       "published": "2026-12-08",
       "ts": "2026-12-08T08:00:00+00:00",
       "queries": [
@@ -1038,9 +1028,9 @@
       ]
     },
     {
-      "title": "AI Debt Binge Is Upending a 40-Year Norm in the US Bond Market - Bloomberg",
-      "source": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDh3S2JjRHo3MkloMF9tTFFDN01CR2Q2aWJ0Q29KYU9aRUpyS29IQmR5elF1LVd4RDE4TVJFTkZIc1BXRjZnZzRmYWRDbTNYYlNPdXAzSVEwV0FQelFJcjVrS0hEYjRqZ2otTkRVVHp0ekNHcFFsUEEzTVVrYzhqZHUxREJocjZMc0lEM0NWZmRBaGtmaXd4Y0RkaTNQRS1LenJidmNMUnFjOF9HM2hCbTM1dw?oc=5",
+      "title": "AI Data Center Builders Tap Junk Bond Market For Nearly $7B - TradingView",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGc5MzRZendpUlZzeTZMdHQ2SG01OTFKQ3hOaXVEdXJYc2wzN3lMcUJoQmVUbnBpUWJpb1l0WUlvQWdGcDFQQ2JRenpBMGpMMllmb3I4cGRYQ0ZFNDFpWjBQMGNzalpmX0hZckxIUG9EZVY2RGRiR01ENUdfU1pGel9jMTJXWXdLZXJ5SXNYUWg2X2szUDlJbmJKNzBJS3hoc05DdWV0TVhybVZIWU9faDNhYXBvN1YydWhR?oc=5",
       "published": "2026-12-07",
       "ts": "2026-12-07T08:00:00+00:00",
       "queries": [
@@ -1048,9 +1038,9 @@
       ]
     },
     {
-      "title": "AI Data Center Builders Tap Junk Bond Market For Nearly $7B - TradingView",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGc5MzRZendpUlZzeTZMdHQ2SG01OTFKQ3hOaXVEdXJYc2wzN3lMcUJoQmVUbnBpUWJpb1l0WUlvQWdGcDFQQ2JRenpBMGpMMllmb3I4cGRYQ0ZFNDFpWjBQMGNzalpmX0hZckxIUG9EZVY2RGRiR01ENUdfU1pGel9jMTJXWXdLZXJ5SXNYUWg2X2szUDlJbmJKNzBJS3hoc05DdWV0TVhybVZIWU9faDNhYXBvN1YydWhR?oc=5",
+      "title": "AI Debt Binge Is Upending a 40-Year Norm in the US Bond Market - Bloomberg",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDh3S2JjRHo3MkloMF9tTFFDN01CR2Q2aWJ0Q29KYU9aRUpyS29IQmR5elF1LVd4RDE4TVJFTkZIc1BXRjZnZzRmYWRDbTNYYlNPdXAzSVEwV0FQelFJcjVrS0hEYjRqZ2otTkRVVHp0ekNHcFFsUEEzTVVrYzhqZHUxREJocjZMc0lEM0NWZmRBaGtmaXd4Y0RkaTNQRS1LenJidmNMUnFjOF9HM2hCbTM1dw?oc=5",
       "published": "2026-12-07",
       "ts": "2026-12-07T08:00:00+00:00",
       "queries": [
@@ -1202,6 +1192,16 @@
       "title": "Land & Expand: Not All Megawatts Are Created Equal - Data Center Frontier",
       "source": "Data Center Frontier",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNl9lZlZzUklWaXJPU252ZTdDWE1zcml0cG5jNDJucGFRbWhONWdjOWxrdmM1RlpiSlBZUFAtblcyZlFJZGdRS2Q3UFNZR0UtWVdBTTI2T0I1enpjTll3NnZwWGtwNHlzWkJtb0hhQkN6WHhhZDQ2TmxrTEMxdmVhSXQ4Tmt4MFZQX3piUmpJNjd1S1Z2cDVjel9EaHNDNEhESFVPTWhOYkM0dw?oc=5",
+      "published": "2026-12-02",
+      "ts": "2026-12-02T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
+      ]
+    },
+    {
+      "title": "The Ghost of Enron Haunts Data Center Financing - The Texas Lawbook",
+      "source": "The Texas Lawbook",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yNE9LQkJhYkZVeGtEZU55YWFUR2ZreHYyc3ZXeGEwMnVPR0FUWHl2MVUzRG9GbzhLMEJERHRNX0dmMGg3Wm9iMV9EZVdDYTU4NFlwNnJXOC14UGhxNnU5Y2s2dmVtMHJRc0pKdEZFa0Q3dlhyS0JZVlNpWm9vZw?oc=5",
       "published": "2026-12-02",
       "ts": "2026-12-02T08:00:00+00:00",
       "queries": [
