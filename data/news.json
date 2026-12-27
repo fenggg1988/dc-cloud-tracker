@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 07:28 UTC",
+  "updated_at": "2026-12-27 08:14 UTC",
   "count": 120,
   "items": [
     {
@@ -843,7 +843,8 @@
       "published": "2026-12-08",
       "ts": "2026-12-08T08:00:00+00:00",
       "queries": [
-        "AI data center bond issuance"
+        "AI data center bond issuance",
+        "data center financing billion"
       ]
     },
     {
@@ -958,16 +959,6 @@
       ]
     },
     {
-      "title": "Banks reassessing US$ 1.2 billion loan for ByteDance data center in Brazil - W.Media",
-      "source": "W.Media",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYjh3Y05uTGhzNmdhbWFocE93NW5hVEF5SEsxUDlCbmVtRGZzdE5aRDB1WkJraGRrRFNMVk9FNDdQVDVLeUxXTWRvR2Fzb3F0Q2lpamVLeDJVMXh4VEQ0TXJ6Y29IZTR5MTRjR2RkSTFwRFpGS2tZUkpGQlYzQTFubkZRZGc4ZFo5NTJEY0JMZmhiYUo5?oc=5",
-      "published": "2026-12-04",
-      "ts": "2026-12-04T08:00:00+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
       "title": "The AI data center boom is in your 401(k). Wall Street’s 2008 safeguards no longer apply - Fortune",
       "source": "Fortune",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeWRKRDROVlNXLVA3THdqMENoR3VZZlJBVGJ5Z1ZSNHp1c2w2cDlOcVBKZjREMTZadmhxQWFtdE52RXh4UGUwYXNuQ1VkaHlSMGRYc190MDY4OVhLeXBrYXl5cjUzZEZkMW5wZ2l4b2V5clVaa2x3c3lQTy1PQXJERg?oc=5",
@@ -1048,9 +1039,9 @@
       ]
     },
     {
-      "title": "KKR-Backed Data Center Firm’s $2.4 Billion Loan Sale Faces Delay - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3lWUWMtSDBKQ3llRVRrMVNnSmpYYlFSck5YR0JjdnphdHdXanY1TGFZM19USTlFekYyTEJXZ1VGcl92NkJSeGN1eER0R01hVVk1RlpJQzBJTmhfNWR0NnpIQkQ4WG5aOWF5dHZSRGYweXpuaGMzZE0xNmZxeW1aQ1ZYQ2J0UzVVZ3BZV3p4STQzdGZjUENiSnktQ3ZreUhQMnB2V0YzRjFpUG9EdHpYNE1zWno?oc=5",
+      "title": "Land & Expand: Not All Megawatts Are Created Equal - Data Center Frontier",
+      "source": "Data Center Frontier",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNl9lZlZzUklWaXJPU252ZTdDWE1zcml0cG5jNDJucGFRbWhONWdjOWxrdmM1RlpiSlBZUFAtblcyZlFJZGdRS2Q3UFNZR0UtWVdBTTI2T0I1enpjTll3NnZwWGtwNHlzWkJtb0hhQkN6WHhhZDQ2TmxrTEMxdmVhSXQ4Tmt4MFZQX3piUmpJNjd1S1Z2cDVjel9EaHNDNEhESFVPTWhOYkM0dw?oc=5",
       "published": "2026-12-02",
       "ts": "2026-12-02T08:00:00+00:00",
       "queries": [
@@ -1058,9 +1049,9 @@
       ]
     },
     {
-      "title": "Land & Expand: Not All Megawatts Are Created Equal - Data Center Frontier",
-      "source": "Data Center Frontier",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNl9lZlZzUklWaXJPU252ZTdDWE1zcml0cG5jNDJucGFRbWhONWdjOWxrdmM1RlpiSlBZUFAtblcyZlFJZGdRS2Q3UFNZR0UtWVdBTTI2T0I1enpjTll3NnZwWGtwNHlzWkJtb0hhQkN6WHhhZDQ2TmxrTEMxdmVhSXQ4Tmt4MFZQX3piUmpJNjd1S1Z2cDVjel9EaHNDNEhESFVPTWhOYkM0dw?oc=5",
+      "title": "KKR-Backed Data Center Firm’s $2.4 Billion Loan Sale Faces Delay - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3lWUWMtSDBKQ3llRVRrMVNnSmpYYlFSck5YR0JjdnphdHdXanY1TGFZM19USTlFekYyTEJXZ1VGcl92NkJSeGN1eER0R01hVVk1RlpJQzBJTmhfNWR0NnpIQkQ4WG5aOWF5dHZSRGYweXpuaGMzZE0xNmZxeW1aQ1ZYQ2J0UzVVZ3BZV3p4STQzdGZjUENiSnktQ3ZreUhQMnB2V0YzRjFpUG9EdHpYNE1zWno?oc=5",
       "published": "2026-12-02",
       "ts": "2026-12-02T08:00:00+00:00",
       "queries": [
@@ -1140,16 +1131,6 @@
       ]
     },
     {
-      "title": "25 AI Data Centers Deep Dive: Uncovering a Truth Far More Terrifying Than Debt Default – How Much Longer Can Oracle and CRWV Sustain? - 36Kr",
-      "source": "36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xQWNIMXNxRHdydU5JYlE4LXFuNF9QMkJJVGtpMFNqbU4yUU82SWhSdGRjNk9lb0RNOEJHTFZoNnZadjRqYXp5Q2NNdTc0bzd4R3ZZ?oc=5",
-      "published": "2026-12-01",
-      "ts": "2026-12-01T02:22:56+00:00",
-      "queries": [
-        "Oracle CoreWeave data center debt"
-      ]
-    },
-    {
       "title": "Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
       "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEZQTUR1V0drWjRGOFc3ZTdYVmZaZnYwc3RfR056RjNoV2hGdVU5LVh6cXhraGp0RnhCYWU5OHZFcDdRMmlLTUhmenFFNnVBNlBlaE5HbzU0enhXeW9wcnBGcjdwRFZUVHFfRy16M2FhNXV2UXV5dFdZTEhPZkFVdw?oc=5",
@@ -1191,9 +1172,9 @@
       ]
     },
     {
-      "title": "Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbmFXLVkyTTlHM0QyZmRkR1lERVFrOXF3MjVtMUhuUVFPMjBXZVUzYldROC1BX1hSTGd3aTdLNG15c3hzbjdNYWJPbHROc1ZXN3JhdEVCQjItQlBtRmpEQjZKeURzV296cHV3SUFhV1FSX1gteGFXNS16MVduaXVpVTd5SHR0Rk5OcGZTeXU0dExrZw?oc=5",
+      "title": "Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers - Bloomberg",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1hlNnlOcUFwWUFqQmVrXzVWZkkwdEpRWTR1cC1Dc0RIb2R3bkgxWGhJRmphUDZfdVViME05SzdmMFduVGFaclJIYVcxWHRnX1NfSXI1Y2pnbFlUcE1rWjZXbVp4aFpLTHBFR0NPRWRjZHFiQ01ET1NFNDBHX3pTdTlzZlcxaXd4VGhzWjFCMEdYTVBtRjBFRGR2SmhpNkwwS2F6cXZvdmxYbzR0VG5SYmhR?oc=5",
       "published": "2026-11-30",
       "ts": "2026-11-30T08:00:00+00:00",
       "queries": [
@@ -1208,6 +1189,26 @@
       "ts": "2026-11-30T08:00:00+00:00",
       "queries": [
         "data center financing billion"
+      ]
+    },
+    {
+      "title": "25 AI Data Centers Deep Dive: Uncovering a Truth Far More Terrifying Than Debt Default – How Much Longer Can Oracle and CRWV Sustain? - 36Kr",
+      "source": "36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xQWNIMXNxRHdydU5JYlE4LXFuNF9QMkJJVGtpMFNqbU4yUU82SWhSdGRjNk9lb0RNOEJHTFZoNnZadjRqYXp5Q2NNdTc0bzd4R3ZZ?oc=5",
+      "published": "2026-11-30",
+      "ts": "2026-11-30T08:00:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
+      "title": "Wall Street's AI Borrowing Binge Looks Like the Telecom Boom. Here's How That One Ended. - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZllNWXhuWXdYRWtxeGdXWVBrLTZDOGtKeXFYOVF6SmlYOF9ESmpHUVpuZTRDOEpNWUFjNG5QMmxrUVY2U0pid0RPVFZwX0R4X0gwVWh2TXhUTGlkeHlvbF9qNFBPcmdKTm1SX2dhX2Y3TTE5SlI1ZldqS1EtOGpRUjI4Z3NNZTczaTBJa3d1UFM4bUlFNXJ3RERrX1dBM2pvckRhUXpDM3p3b2hacUtKaUw5ajA5RmlsU2w1cWhwQWxETG8xcG93?oc=5",
+      "published": "2026-11-30",
+      "ts": "2026-11-30T08:00:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
       ]
     }
   ]
