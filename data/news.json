@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-28 08:25 UTC",
+  "updated_at": "2026-12-28 09:16 UTC",
   "count": 120,
   "items": [
+    {
+      "title": "DATA CENTRES: Alberta May See ‘Gigawatt-Scale’ AI Data Centres Under Construction This Year - EnergyNow",
+      "source": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHVkaGNLYmRZZ2NqUm1DakVZNjltZDVsaGJjNGtzai1jaWVxY2lYMjlpRndMNWItdHdPeEJyelFSMU1KTlJ1OTVWUE1TYW00N0NpNXZTZlNyZVZBTkpBa0F6T0JWS2JnRWJmVnJxNG4wV3dhNVcxZjBvaU0tbEpCTk5YY3huQklCN09DdzdwWnBsd0RfcUtjMDBLeU5HcHNQX1ZqZEdWeDE?oc=5",
+      "published": "2026-12-28",
+      "ts": "2026-12-28T07:29:47+00:00",
+      "queries": [
+        "data center construction gigawatt"
+      ]
+    },
     {
       "title": "Is the World's Largest Data Center Project Collapsing? SoftBank Halts IPO, Stargate Faces Urgent Capital Chain Crunch - 36Kr",
       "source": "36Kr",
@@ -30,16 +40,6 @@
       "ts": "2026-12-27T22:43:31+00:00",
       "queries": [
         "data center financing billion"
-      ]
-    },
-    {
-      "title": "DATA CENTRES: Alberta May See ‘Gigawatt-Scale’ AI Data Centres Under Construction This Year - EnergyNow",
-      "source": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHVkaGNLYmRZZ2NqUm1DakVZNjltZDVsaGJjNGtzai1jaWVxY2lYMjlpRndMNWItdHdPeEJyelFSMU1KTlJ1OTVWUE1TYW00N0NpNXZTZlNyZVZBTkpBa0F6T0JWS2JnRWJmVnJxNG4wV3dhNVcxZjBvaU0tbEpCTk5YY3huQklCN09DdzdwWnBsd0RfcUtjMDBLeU5HcHNQX1ZqZEdWeDE?oc=5",
-      "published": "2026-12-27",
-      "ts": "2026-12-27T18:33:29+00:00",
-      "queries": [
-        "data center construction gigawatt"
       ]
     },
     {
