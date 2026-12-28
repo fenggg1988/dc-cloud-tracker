@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 07:26 UTC",
+  "updated_at": "2026-12-28 07:37 UTC",
   "count": 120,
   "items": [
     {
@@ -211,16 +211,6 @@
       "ts": "2026-12-22T22:12:18+00:00",
       "queries": [
         "Microsoft OR Amazon OR Google OR Meta data center capex"
-      ]
-    },
-    {
-      "title": "Why AI's Impact on Markets No Longer Stays in One Asset Class - www.stonex.com",
-      "source": "www.stonex.com",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUU1bzFrNU5UU0FnYWdQbnQ1dUpYVnZ0OHVOaXQzSzhKQlQyU29MUVRpS09BNEY1WWZPMDFFTXlXQ3NTYzlqNlBWZXJGTHhFaVVGZ1NJN3hLNGRGWXdHRFNlUUt5djE2bmV2WkdIVXhFZXRyZ2lBd2pUdm1pTlVic2M5Yk51Uk4wdnJWREZNajRnQ2IxdVZoTEt4dlBlSVFLVFE?oc=5",
-      "published": "2026-12-22",
-      "ts": "2026-12-22T20:22:56+00:00",
-      "queries": [
-        "AI data center bond issuance"
       ]
     },
     {
@@ -1209,6 +1199,16 @@
       "ts": "2026-11-29T08:00:00+00:00",
       "queries": [
         "data center construction gigawatt"
+      ]
+    },
+    {
+      "title": "The Cost of Insuring SpaceX and Oracle Against Default Just Hit Record Highs. Wall Street Is Pricing Their Debt Like Junk. - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcWdjWDVyc1dybjVJbWYwTVp3T3JKaXgyU0JaclZFUVVwTmJKcXYyYWZaQ1k4V192djlZdEQ0YXFnNmFqeFppd21MQ2pnSGQ3b3VvUUR2OVdLM1pkN2NWM3FkeHRGVHZVdW9TUHV3QjA0UVNDYm44X21kOGxfaXNkdWxwU2JjZE50TWFFdG9nY1FLT3VIeFhEVUxNWTA1X3JXLV95MkF1SjJ2NVVBQXY3YVVjdTdnd0duaWFYRFdjMFd4RERBajg3WmZELVVha3B5Y2hOang0MTFRa203emYtM0w1VFlOdllPQmotUEs1NkY2Xzl0a19z?oc=5",
+      "published": "2026-11-28",
+      "ts": "2026-11-28T08:00:00+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
       ]
     }
   ]
