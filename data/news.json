@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 08:32 UTC",
+  "updated_at": "2026-12-29 09:05 UTC",
   "count": 120,
   "items": [
     {
@@ -73,16 +73,6 @@
       ]
     },
     {
-      "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey",
-      "source": "TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
-      "published": "2026-12-28",
-      "ts": "2026-12-28T13:42:07+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
       "title": "Is the World's Largest Data Center Project Collapsing? SoftBank Halts IPO, Stargate Faces Urgent Capital Chain Crunch - 36Kr",
       "source": "36Kr",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PaE9NVC13UjlqNGtsVUJld2pCekZXQlhmZEx6akllX1RrSnhRZER5RURYTF9zTEdzRmJwNy0yS1Z3NGxCNDItM0lPWV9XaTZnVGEw?oc=5",
@@ -123,7 +113,7 @@
       ]
     },
     {
-      "title": "AI Data Center Risk: Demand Isn’t The Problem, Financing Is. - Real Investment Advice",
+      "title": "AI Data Center Risk: Demand Isn’t The Problem, Financing Is. - RIA - Real Investment Advice",
       "source": "Real Investment Advice",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWppVTNpbUNEckpzN3NzWU15QXdrTmZsa2tERUhQeW8xQnhnMHRSWVZWN2hpN014Ukw0Rk9zMW9iRG11c2NDNTREMmdwVUwyZ2J3bHBVejBVQ3JpSVI4MEFXOXU5TmI5dHc0el9DcFRma2NiS1RfN2xISjFhamhSZU82S2I5c1MwVmh2Rzd0RWo3bmpCUllyQnBKUm9BM3J5NzFzcVFpQmg?oc=5",
       "published": "2026-12-25",
@@ -346,6 +336,16 @@
       "title": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia. - Nasdaq",
       "source": "Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLW1nV0t1MHAzM0Zqb0dESXJhMXp0c2dBWlFyN1Z3STVqeXp3bl9mOG56cVZRTWxUbFFvaG05d1hLWm5ST0t6V05XX0Naejd2U0xNLVNaSjBScks4alBTRTUwVjdNdEkzRnN3NUdpem5MdVdNR1NCa3pwd25PWnBMZGM0d0QtbnVsU1FVS0pmdGpVanRsUUNXX2U5ZzVwSlFMZ253RFZDYVYxVG9mYm9VeGhwUUtIem1HQ1Jz?oc=5",
+      "published": "2026-12-17",
+      "ts": "2026-12-17T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
+      ]
+    },
+    {
+      "title": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia. - The Motley Fool",
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOEpFRlNybjh3YVNGdlo5SkxSaGl5bTNNZVQ1NUtvNXl3Nnh2bndndWNSZnlIRG1GTFotZGRBX1NGelpKTVZnQ2duRnRndlRrTThvd004ZmVpY3dXeklWODZVTk9HMDd2anByV053dkpOdWM5dzBBMEVjU0p2TnNNWDlRaU0wdTlSM3dxZ0xyRWdaUUY0Tk5qOS15LWt4N252cUFvdG43MWtMLTdkT1c1UXVEdlhQTkZlZDdCWlUzazJ4UVBiTXY0WXRHcERaSG5iN2R3LWFFVXZSMV9hbk9SSjhUWQ?oc=5",
       "published": "2026-12-17",
       "ts": "2026-12-17T08:00:00+00:00",
       "queries": [
@@ -837,6 +837,16 @@
       ]
     },
     {
+      "title": "Nvidia, Oracle, CoreWeave Bonds Slump Below Par on AI Spending Fears - JournalArta",
+      "source": "JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa3BZRTJncExOWS1fVGpCMnh3OG8wTTJ6ZmVzSUVyT2Zhd2FhNXhvd1ppZDNZYzh1UWtydEZweVZpTF9NZy1rMWJfOE5LcjUwSU1YZldzdXJSNERxblg2d09lZTU1SnBIcHVXSWV4eTRlMXNIcG1GSjIzQXlPTUpKekVpVXBDQzlELUZ2cEc3MjRlWmdkUkxWSy1TZzBJRVEzVE96MTlSeWx6UQ?oc=5",
+      "published": "2026-12-08",
+      "ts": "2026-12-08T11:15:15+00:00",
+      "queries": [
+        "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
       "title": "Data Center Developers Return To Junk Bond Market To Fund Projects For Meta, Anthropic - Bisnow",
       "source": "Bisnow",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcFVTeHg4LW9PM0pUcjFPSVRkTkViaS1BUjZ0YUhhSDdoanJyeWNjYkp5TVNNeUg2aVo2aWV0WlpkMjVGellZUVRNUks5OXRCYXFibF9wSldMeC1pcGNjc2pWaUEzbjVXdVBWRUdhbll5bmNXdUhieHFqLTQ4ekUwa2RRQ3daT25HajZjTG5oRWdYWVRuYllhTVYtUkZOSHkwb2xqai1XVWxTLUY0ZGZMVGNWdDlHOFliWkhSbHNyZkVGUE9Ibl9uMkYxM20yVzFPRjJQNFR1TFY3dFJZN0I1SEVPSWs?oc=5",
@@ -989,9 +999,9 @@
       ]
     },
     {
-      "title": "Goldman Says Buy SpaceX-Linked Bonds While Selling Data Center Debt. Here’s What Sets SpaceX Apart - TIKR.com",
-      "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYm85WmRIWXVmMXhwcXpGU1Y0aXdWMnRjNnhnSzhVZzVMOXhyeVZKUktmcXBHSVhXcEdXUzd4Z1dRYW1BaVBJV3BmZkd1RlF0ZWRVU3gzajBscG1WbDh3RzZvbWptWXNsTVdGVnlEcVdsN1pSdXY1bTNOSEROb1VReEpYYTg5d1hqQ1RFaTdBMFFMa0k1T2tOczhEOWN6RU1jeEFsU3pkT0IyQ3lnY0R1SDNUM2RaWUlRQ0lucVNrUQ?oc=5",
+      "title": "Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries - Barron's",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTZNanNLemQyclFaY2xJOXJCWFc5M2txYS11Z01EdzNjNWdQSG5iWFRaRWNlenFOWkVnbTl2cXRVRnUweEVmR1RickZKU041TzljWmZVRlUtX1V2NWRzM2NyeGJ1ZjFoSXBMSDVwVERFbDZfSGZNV1VqT0EySG5iM1hWUQ?oc=5",
       "published": "2026-12-04",
       "ts": "2026-12-04T08:00:00+00:00",
       "queries": [
@@ -1052,16 +1062,6 @@
       "title": "Banks sell AI data center loans at discounts as $2.4B Singapore deal slips - MLQ.ai",
       "source": "MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTRnSDdHaVhzb3FGWTlHUkFlTGh3V01WRHFBLXlKdHZrNUJpVVBscm96R05HbE4xSHoteFBfSDBZWGwyQVBsNzYxRVl5bHY2anhTVEl4NExSVnNuTGV3RUJURXlsVVp2Nzc2eGh2ZnZpbnpyYWRPa2owYXZOeG5wTUNrcDYwSXU2VmVMRFZJRS0xcU9CNXZGXw?oc=5",
-      "published": "2026-12-03",
-      "ts": "2026-12-03T08:00:00+00:00",
-      "queries": [
-        "Oracle CoreWeave data center debt"
-      ]
-    },
-    {
-      "title": "A Stark Warning: The “AI Debt Crisis Is Getting Worse.” Here’s Who Falls First. - TIKR.com",
-      "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMjlIQ3dJTWdCQkl1b2dBeDVfd1Y3ZWloMlJZdDA5QjF6cU5ady1mUWVVVUs3SW9XRHJSOHp2ZmJUaEJzTXFObWw0OW85LUs4cEJYcENyWjdmU01Gc0ZTNTlGaGJPX21NOXRiSzdlaTZZbTRGRks5UmY3TUdaSzZBRHptTk9nQ0lMZTVOR0liVnYxeUJIWDJKUmt3VUxIWU8y?oc=5",
       "published": "2026-12-03",
       "ts": "2026-12-03T08:00:00+00:00",
       "queries": [
