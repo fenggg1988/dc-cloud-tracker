@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 07:42 UTC",
+  "updated_at": "2026-12-30 08:06 UTC",
   "count": 120,
   "items": [
     {
@@ -614,16 +614,6 @@
       ]
     },
     {
-      "title": "Blackstone-Backed Rowan Plans $1.25 Billion ABS for Data Center - Bloomberg",
-      "source": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFRTaC1jWGRQZTRhZFplMG5Sc0ZZYlE3dTJLWkNZdnVJdl92M01xT0ZMb1E0V3dhYmRxREo2RHl2R1J6c0RRbkJaS2ZwM2RkWXB0bUxlMXlNMmdFel9yVmxhOEYtbmpFcE5zSEoxbEVtM0YzRmw1dkVXXzJvdVltSGN3aVNYRHVRT1dFZUtVUkNPb2NOWVJEV0YyNjY4WDBKcTZUb0xXMjRaSkJRSlJmYW5Ecw?oc=5",
-      "published": "2026-12-11",
-      "ts": "2026-12-11T08:00:00+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
       "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues - Yahoo Finance",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQelJuaTc0Z3hscFR0ckxVNWhEU3hKSElEU3J3RW02ZHBvbnBXeDMtNmVCLWlmOW9HUkZOYjludm91QWlUUW80ZWs2M01COFNwUUNiWldCb3JyQm5DWmlhM1NIWTVRNzdLVVBVc0RxQWRoOUtUcDFnNVJic01zeUpnN1Nfcm5YMGVtUEx4eVVTUERqNFVBSG0tc3JuTkY?oc=5",
@@ -634,9 +624,9 @@
       ]
     },
     {
-      "title": "Anthropic data center provider Nscale pauses $69B West Virginia project - Construction Dive",
-      "source": "Construction Dive",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVZPMzJSZFRNb1FFWjZDQ2t3T1pqWmR0a3d0MUpFVUgyUDN1cDk5RFJaREcwQmZpNmFId0dOOEtaSDBuaWJVUmd1UUlDMzVwUkx2Y3ZaUllsY3VRU3ZlX1FVaTd3M1huWUgwUHB0ZHB1VUhZTW8tb0FxNTdZY0I0dmsyR0pSdU1mMXBWWjMtM19pVm5HX0ViRXVyVF9yV09GcHdOOXUyMEM1X1NpNGdOTE5n?oc=5",
+      "title": "Blackstone-Backed Rowan Plans $1.25 Billion ABS for Data Center - Bloomberg",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFRTaC1jWGRQZTRhZFplMG5Sc0ZZYlE3dTJLWkNZdnVJdl92M01xT0ZMb1E0V3dhYmRxREo2RHl2R1J6c0RRbkJaS2ZwM2RkWXB0bUxlMXlNMmdFel9yVmxhOEYtbmpFcE5zSEoxbEVtM0YzRmw1dkVXXzJvdVltSGN3aVNYRHVRT1dFZUtVUkNPb2NOWVJEV0YyNjY4WDBKcTZUb0xXMjRaSkJRSlJmYW5Ecw?oc=5",
       "published": "2026-12-11",
       "ts": "2026-12-11T08:00:00+00:00",
       "queries": [
@@ -647,6 +637,16 @@
       "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing - CNBC",
       "source": "CNBC",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uTWNaSU1TYWZnOExsSWd6RjZBU1FhZzFwQ2Y0ZF82T1hVVlp0VnYzVUxWM0xhUkNlblVOaGxEbEdKWnRiZXpTOFgzbUNfQ280UDA2SXdLbzdYOGNVR1RKN0ZGNEdwaTNFR0RfTGljR1k5VXk1V3BTYzhuY9IBgAFBVV95cUxOVHlkX09IcHpZZ1Bhc0l5N3FSMnVpQTVSNjRIb3BHXzJCQU9DRFJHZDFXdmE2c1pNRU1QNnlGbGVPcUh0N1pub1NaLU5hbTNENlY2a3FWZVpyVld5cXE5N09yMVBMV2RKY1A2MmsyM0RsMXl1cG4xXzcxWkhucnZLTw?oc=5",
+      "published": "2026-12-11",
+      "ts": "2026-12-11T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
+      ]
+    },
+    {
+      "title": "Anthropic data center provider Nscale pauses $69B West Virginia project - Construction Dive",
+      "source": "Construction Dive",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVZPMzJSZFRNb1FFWjZDQ2t3T1pqWmR0a3d0MUpFVUgyUDN1cDk5RFJaREcwQmZpNmFId0dOOEtaSDBuaWJVUmd1UUlDMzVwUkx2Y3ZaUllsY3VRU3ZlX1FVaTd3M1huWUgwUHB0ZHB1VUhZTW8tb0FxNTdZY0I0dmsyR0pSdU1mMXBWWjMtM19pVm5HX0ViRXVyVF9yV09GcHdOOXUyMEM1X1NpNGdOTE5n?oc=5",
       "published": "2026-12-11",
       "ts": "2026-12-11T08:00:00+00:00",
       "queries": [
@@ -786,16 +786,6 @@
       ]
     },
     {
-      "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3gtc24tME1OaGN3M1VUTUlLbEFqZ3BDZGZENXJRbmJPcVRsTTNOaWRIUFYtV0p4Mktzdl9aVjlwMTE4UGJUUjhGak5UeUVQQWJCN3hxVlE5MFhBLXMyZ0I1bFlPekdxYXdvWmFtVEllaGkxeXNERXhlcERLOEs0X1oyc1BJdklfc1cxQU03Nm1NTFBWQlpN?oc=5",
-      "published": "2026-12-10",
-      "ts": "2026-12-10T08:00:00+00:00",
-      "queries": [
-        "data center financing billion"
-      ]
-    },
-    {
       "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites - TechCrunch",
       "source": "TechCrunch",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE1pZ21zTXpmQWtFMlR5U0pYVzVmb0oya3g0OHgzOTNyNzM3R1I3UmoxbmpNSHM3UjNuaGRfMnpnTldfSkprWDRXYm14d1J4ZFpSRkl5Q25HdV9UTllMSVE2RXJXTkk4eTVBMGlyeGxlZjZjaVF3d1BES1A4eXIxRlBXYXFjeFpQc0pjdGZKUDd0aUhUVnFZR1MtMXlOeVZJ?oc=5",
@@ -804,6 +794,16 @@
       "queries": [
         "data center financing billion",
         "data center construction gigawatt"
+      ]
+    },
+    {
+      "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3gtc24tME1OaGN3M1VUTUlLbEFqZ3BDZGZENXJRbmJPcVRsTTNOaWRIUFYtV0p4Mktzdl9aVjlwMTE4UGJUUjhGak5UeUVQQWJCN3hxVlE5MFhBLXMyZ0I1bFlPekdxYXdvWmFtVEllaGkxeXNERXhlcERLOEs0X1oyc1BJdklfc1cxQU03Nm1NTFBWQlpN?oc=5",
+      "published": "2026-12-10",
+      "ts": "2026-12-10T08:00:00+00:00",
+      "queries": [
+        "data center financing billion"
       ]
     },
     {
