@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 07:46 UTC",
+  "updated_at": "2026-12-31 08:08 UTC",
   "count": 120,
   "items": [
     {
@@ -353,16 +353,6 @@
       ]
     },
     {
-      "title": "Meta Stock Leads 3 AI Infrastructure Picks Riding The Data Center Spending Boom - Simply Wall St",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTVJGaGpiaW9VekxGMWNvN3k3YU5GR2dqWmtPdDJXT2VEQW9feXJGQlZnbU56SG1YeWk1b1UteTdxSUJNTEpFZmR3TVcyM2VfTGx4VUs3UHhyZldVcVZOeWljLTVoaTA1Z3JfWjh4RTFYQjlMSHB1QjA5T3ptNUh6QS1VNWxySDB6dVdIeU5VWVFNWFFlUVotM3IzcmJtbkNldkZTdi1FS05UVmRvV2NaNW9McDNBbWwycUlpMzBOcTQza2xubHFNa1hR0gHPAUFVX3lxTE82eGs4S05ET2tPQlhlMUhkVGpWNmRneng0emZiaVFyU19Xd3VIMC1jQ0VRUmM0YkdIaWNib3kyM3RjTGhRQzl4LWJILUJybHhXdGZRdndQamJ1OWFkV0JyeUpfSUtQMGd4cUJmVFlnSHlBWUtZZlFNdVJiNUIzVU9neFk5Sk1NY0x3eC1Sc2Rzb055OUxuU2RDaTlUcXNfc0d3a2owU1ppek9MbDI5ZWk1OU9PYm9zdzJBNVo2SGxHX1VNZk9ERGlVMWVmWlVsQQ?oc=5",
-      "published": "2026-12-22",
-      "ts": "2026-12-22T22:12:18+00:00",
-      "queries": [
-        "Microsoft OR Amazon OR Google OR Meta data center capex"
-      ]
-    },
-    {
       "title": "Inside Lambda’s $33 Billion Plan for a Gigawatt-Scale Alabama Data Center Campus - Data Center Frontier",
       "source": "Data Center Frontier",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYUJqNHRTQlBRYVZxTTJudGpzaldtdTZHZncyVGRJWGN5M2dXYnM2V1VUeFpRNC1BTk1qVmFZMTFGV01IblowU1dfZmx3OGxJaWFWTGo1Zl9GR1NSYXQ1R1ZkZzExbERmeU4zcWNTaXB2ZnJTYm9KV0ZNWks2bzJaMjNjQzRjYUc4QktBMkdScFN1TnBtS3V1V1JjcWVsY1F5ZVA3VERZVHV3eVNta0JHZFBxcGpKQ2Q2aTlIT1Q1THYtSDdSTTZrdlYwNXVlTEdKbGxyaVIzT3o?oc=5",
@@ -530,6 +520,16 @@
       "ts": "2026-12-16T08:00:00+00:00",
       "queries": [
         "Oracle CoreWeave data center debt"
+      ]
+    },
+    {
+      "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle - Nasdaq",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdG81d1RlclgtSW5fRDRZeGVTNFMzUjUzS2sxOEZ1Y1RjYS1xSGtZNm1sMl9aT2t3QmZWSW9aY3FlZVpZOWxiRmxCTTRVZGIxUlduLXpWcXMweEJ6a2NJOGtLMVN6eFJMSG44NjI0RUFlVW1YZjRyVWFiQVpVZ2FucWlFUDFZQ1NUNnpBYWVaN2pKVXhpSzVnTTFxY0NaSFEyNWh4blBGNTRLWmdKWUdWVjBSOHZfUzQ?oc=5",
+      "published": "2026-12-16",
+      "ts": "2026-12-16T08:00:00+00:00",
+      "queries": [
+        "GPU purchase Microsoft Amazon Meta Google Oracle"
       ]
     },
     {
