@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 07:48 UTC",
+  "updated_at": "2027-01-01 07:50 UTC",
   "count": 120,
   "items": [
     {
@@ -294,6 +294,16 @@
       ]
     },
     {
+      "title": "AI investment nearly doubled this year. Investors are bracing for a slowdown in 2027 - Morningstar Australia",
+      "source": "Morningstar Australia",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0xnd2ZVaVo1TFR6RWE4Rmp5MHI5UjBia0d5eGg1Y1pmeUR2Tl9UV0FpdTktVUxObkFIMG9nanl2U0ZqQnJuejNRRGRvMHhNVkZFQk5rWmowZ2JkQ2pWaUt6RXNDeldyQVZ1dTZCUWlhTFotRUhJd0JKN0E4WjdMeU5sSGJ1bGVSTnBNRFV2aTdCYmdORjhrU1BsY29vOTIwMFg5Qk9RWVJhb0s0TlYtMmNxc1JVZw?oc=5",
+      "published": "2026-12-25",
+      "ts": "2026-12-25T10:42:17+00:00",
+      "queries": [
+        "hyperscaler capex data center"
+      ]
+    },
+    {
       "title": "AI Data Center Risk: Demand Isn’t The Problem, Financing Is. - RIA - Real Investment Advice",
       "source": "Real Investment Advice",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWppVTNpbUNEckpzN3NzWU15QXdrTmZsa2tERUhQeW8xQnhnMHRSWVZWN2hpN014Ukw0Rk9zMW9iRG11c2NDNTREMmdwVUwyZ2J3bHBVejBVQ3JpSVI4MEFXOXU5TmI5dHc0el9DcFRma2NiS1RfN2xISjFhamhSZU82S2I5c1MwVmh2Rzd0RWo3bmpCUllyQnBKUm9BM3J5NzFzcVFpQmg?oc=5",
@@ -581,6 +591,16 @@
       "ts": "2026-12-15T08:00:00+00:00",
       "queries": [
         "GPU purchase Microsoft Amazon Meta Google Oracle"
+      ]
+    },
+    {
+      "title": "Oracle AI Infrastructure Revenue Surges 146%, but Free Cash Flow Deficit Widens 4.5-Fold - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yMS0zWGJoMDlyeTJ5QURodTI0NTZiTkhQdm5KVmI1aUx2cFN3LWpTbVp2WmNTd1hFSm9xZk1hLWtQR1pFa1ZfRW5aVVlkRWJJNjNkdFhuN0JITy02NU5nXzY4czJBU2FscVdNRlp1UHN6d0kzWlE?oc=5",
+      "published": "2026-12-14",
+      "ts": "2026-12-14T08:00:00+00:00",
+      "queries": [
+        "AI infrastructure funding gap"
       ]
     },
     {
@@ -1186,27 +1206,6 @@
       "ts": "2026-12-04T08:00:00+00:00",
       "queries": [
         "GPU purchase Microsoft Amazon Meta Google Oracle"
-      ]
-    },
-    {
-      "title": "The AI data center boom is in your 401(k). Wall Street’s 2008 safeguards no longer apply - Fortune",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeWRKRDROVlNXLVA3THdqMENoR3VZZlJBVGJ5Z1ZSNHp1c2w2cDlOcVBKZjREMTZadmhxQWFtdE52RXh4UGUwYXNuQ1VkaHlSMGRYc190MDY4OVhLeXBrYXl5cjUzZEZkMW5wZ2l4b2V5clVaa2x3c3lQTy1PQXJERg?oc=5",
-      "published": "2026-12-03",
-      "ts": "2026-12-03T08:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance"
-      ]
-    },
-    {
-      "title": "AI’s financial engineering could turn a tech bust into a credit crisis - Fortune",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORWRHUnNNc2dQelRmTFBpLVBjN1RHV2tvN0lkazI0QXFZSExjY1dJeXBpTzZNeVhHNjIyTUV5c0NzYmdqSVVyUnZtODJSalViT1FZLXlmRUlXWE5aMnR6WkVrckxuZXB0VVM3ampUeWc0VkEzZTVLY09LZU1ldVFsd244WDJrVXFZc0hEZWRjalI?oc=5",
-      "published": "2026-12-03",
-      "ts": "2026-12-03T08:00:00+00:00",
-      "queries": [
-        "AI data center bond issuance",
-        "Oracle CoreWeave data center debt"
       ]
     }
   ]
